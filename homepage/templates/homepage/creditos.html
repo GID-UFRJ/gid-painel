@@ -1,4 +1,5 @@
 {% extends "common/base.html" %}
+{% load i18n %}
 
 {# Diz explicitamente para não renderizar o indice global nesta página #}
 {% block indice_global %}{% endblock %}
@@ -9,16 +10,19 @@
     <br>
     <div class="row justify-content-center">
         <div class="col-8">
-            <h2 class="text-center text-black">Desenvolvimento</h2>
+            <h2 class="text-center text-black">{% translate "Desenvolvimento" %}</h2>
             <br>
             <div class="text-black text-justify">
                 <p>
+                    {% blocktranslate trimmed %}
                     O Painel “PG e Pesquisa da UFRJ em números” foi desenvolvido ao longo do ano de 2025 de forma conjunta pela equipe do <a href='https://pr2.ufrj.br/gid/'>GID</a>.
                     O projeto, desde sua concepção, visou culminar na elaboração de uma ferramenta útil à gestão e tomada de decisão institucional para a UFRJ. Em reuniões iniciais, definiu-se 
                     que o painel iria utilizar apenas ferramentas e dados abertos em seu desenvolvimento, tanto por questões de transparência quanto para evitar gastos perenes com licenças de 
                     softwares/bases de dados proprietários.
+                    {% endblocktranslate %}
                 </p>
                 <p>
+                    {% blocktranslate trimmed %}
                     As reuniões mensais do GID foram utilizadas para tanto o acompanhamento quanto refinamento do projeto, assim como reuniões extras dedicadas exclusivamente à discutir algum aspecto
                     específico da aplicação. Foi através do trabalho conjunto do grupo que foram definidas todas 
                     as características do painel, como as ferramentas e dados utilizados em seu desenvolvimento, assim como a estruturação de seu conteúdo. Por exemplo, a versão inicial do 
@@ -26,52 +30,55 @@
                     <a href="https://github.com/plotly/dash">Dash</a>. Entretanto, a partir do feedback de toda a equipe, percebeu-se bem cedo no ciclo de desenvolvimento que iríamos necessitar
                     de uma ferramenta mais versátil, o que desencadeou uma rápida migração da aplicação para <a href="https://github.com/django/django">Django</a>, framework no qual a versão final 
                     do painel foi implementada.
+                    {% endblocktranslate %}
                 </p>
                 <p>
+                    {% blocktranslate trimmed %}
                     A definição das fontes de dados também foi amplamente decidida no decorrer de tais reuniões. Para dados de pesquisa, sempre se cogitou utilizar os dados da 
                     <a href="https://openalex.org/">OpenAlex</a>. Por outro lado, nos estágios iniciais do projeto, planejava-se utilizar informações da plataforma 
                     <a href="https://graduação.ufrj.br/index.php/559-sistema-integrado-de-gestao-academica/164">SIGA</a> como fonte de dados para os painéis de Pós-Graduação, algo que rapidamente se mostrou inviável após discussões internas do grupo.
-                    Logo, optamos por utilizar os <a href="https://dadosabertos.capes.gov.br">Dados Abertos CAPES</a> para tais painéis.                 
+                    Logo, optamos por utilizar os <a href="https://dadosabertos.capes.gov.br">Dados Abertos CAPES</a> para tais painéis.
+                    {% endblocktranslate %}
                 </p>
-                <p> 
-                    Com a identificação rápida e eficiente do ônus e bônus de cada fonte de dados por meio do grupo, foi possível não apenas selecionar fontes de dados adequadas, 
+                <p>{% blocktranslate trimmed %}Com a identificação rápida e eficiente do ônus e bônus de cada fonte de dados por meio do grupo, foi possível não apenas selecionar fontes de dados adequadas, 
                     como também estabelecer que tipos de visualizações poderiam ser extraídas dos dados, o que foi essencial para estabelecer estratégias de limpeza e organização dos mesmos.
                     Ao final desse processo, obtivemos um rico, porém compacto (aprox. 725MB) banco de dados que mostra diversas facetas da Pesquisa e Pós-Graduação da UFRJ. O <i>dump</i> desse banco de dados
-                    está disponível publicamente <a href="https://zenodo.org/records/21283991">neste link</a>.
-                </p>
+                    está disponível publicamente <a href="https://zenodo.org/records/21283991">neste link</a>.{% endblocktranslate %}</p>
                 <p>
+                    {% blocktranslate trimmed %}
                     Em suma, o GID e a PR-2 esperam que o painel seja útil no sentido de auxiliar tomadas de decisão institucionais e que possamos continuar 
                     trabalhando junto à comunidade acadêmica da UFRJ para melhorar este painel e realizar cada vez mais seu potencial enquanto ferramenta de gestão. Qualquer feedback sobre o painel
                     pode ser enviado para o email do GID: <a href="mailto:gid@pr2.ufrj.br">gid@pr2.ufrj.br</a>.
+                    {% endblocktranslate %}
                 </p>
 
-            <h2 class="text-center text-black">Créditos</h2>
+            <h2 class="text-center text-black">{% translate "Créditos" %}</h2>
             <br>
 
                 <ul>
                     <li class="list-group-item mb-3">
-                        <strong>Coordenação geral</strong>
+                        <strong>{% translate "Coordenação geral" %}</strong>
                         <ul class="mt-1">
                             <li>Prof. Jacqueline Leta (<a href="http://lattes.cnpq.br/4133191475294218">Lattes</a>)</li>
                             
                         </ul>
                     </li>
                     <li class="list-group-item mb-3">
-                        <strong>Programação</strong>
+                        <strong>{% translate "Programação" %}</strong>
                         <ul class="mt-1">
                             <li>Gabriel Alves Vieira (<a href="http://lattes.cnpq.br/4543319851875322">Lattes</a>)</li>
                             <li>Leonardo Tinoco Rosa (<a href="http://lattes.cnpq.br/0910251371146905">Lattes</a>)</li>
                         </ul>
                     </li>
                     <li class="list-group-item mb-3">
-                        <strong>Levantamento de dados</strong>
+                        <strong>{% translate "Levantamento de dados" %}</strong>
                         <ul class="mt-1">
                             <li>Felipe Silva Izidoro da Fonseca (<a href="http://lattes.cnpq.br/3033849341307886">Lattes</a>)</li>
                             <li>Raquel de Souza Leal (<a href="http://lattes.cnpq.br/4136609790390562">Lattes</a>)</li>
                         </ul>
                     </li>
                     <li class="list-group-item mb-3">
-                        <strong>Agradecimentos especiais</strong>
+                        <strong>{% translate "Agradecimentos especiais" %}</strong>
                         <ul class="mt-1">
                             <li>Prof. Vania Lisboa da Silveira Guedes (<a href="http://lattes.cnpq.br/8438289850732520">Lattes</a>)</li>
                             <li>Prof. Doris Kosminsky (<a href="http://lattes.cnpq.br/4801768397535572">Lattes</a>)</li>

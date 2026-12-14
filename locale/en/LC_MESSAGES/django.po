@@ -1,0 +1,1560 @@
+# Traduções para o inglês do painel "PG e Pesquisa da UFRJ em Números".
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 22:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: common/templates/common/partials/_footer.html:12
+msgid "Logo UFRJ"
+msgstr "UFRJ logo"
+
+#: common/templates/common/partials/_footer.html:17
+msgid "Prédio da Reitoria, 2º andar"
+msgstr "Rectory Building, 2nd floor"
+
+#: common/templates/common/partials/_footer.html:19
+msgid "Telefone"
+msgstr "Phone"
+
+#: common/templates/common/partials/_footer.html:27
+msgid "Ouvidoria UFRJ"
+msgstr "UFRJ Ombudsman"
+
+#: common/templates/common/partials/_footer.html:30
+msgid "Acesso à Informação"
+msgstr "Access to Information"
+
+#: common/templates/common/partials/_footer.html:35
+msgid "Desenvolvimento e créditos"
+msgstr "Development and credits"
+
+#: common/templates/common/partials/_footer.html:52
+msgid "Pró-Reitoria de Pós-Graduação e Pesquisa"
+msgstr "Office of the Vice-Rector for Graduate Studies and Research"
+
+#: common/templates/common/partials/_footer.html:54
+msgid "Voltar ao topo"
+msgstr "Back to top"
+
+#: common/templates/common/partials/_grafico_com_filtros.html:50
+msgid "Carregando..."
+msgstr "Loading..."
+
+#: common/templates/common/partials/_head.html:33
+msgid "Painel - PG e Pesquisa da UFRJ em Números"
+msgstr "Dashboard - UFRJ Graduate Studies and Research in Numbers"
+
+#: common/templates/common/partials/_indice_graficos.html:21
+msgid "Ir para:"
+msgstr "Go to:"
+
+#: common/templates/common/partials/_indice_graficos.html:33
+msgid "Voltar ao início"
+msgstr "Back to start"
+
+#: common/templates/common/partials/_indice_graficos.html:34
+msgid "Topo"
+msgstr "Top"
+
+#: common/templates/common/partials/_info_adicional.html:6
+msgid "Ver informações adicionais"
+msgstr "View additional information"
+
+#: common/templates/common/partials/_layout_de_filtros_dinamico.html:32
+msgid "Baixar dados como CSV"
+msgstr "Download data as CSV"
+
+#: common/templates/common/partials/_layout_de_filtros_dinamico.html:33
+msgid "Baixar CSV"
+msgstr "Download CSV"
+
+#: common/templates/common/partials/_navbar.html:6
+msgid "Logo da UFRJ"
+msgstr "UFRJ logo"
+
+#: common/templates/common/partials/_navbar.html:8
+msgid "PÓS-GRADUAÇÃO E PESQUISA DA UFRJ EM NÚMEROS"
+msgstr "UFRJ GRADUATE STUDIES AND RESEARCH IN NUMBERS"
+
+#: common/templates/common/partials/_navbar.html:15
+msgid "Idioma"
+msgstr "Language"
+
+#: common/templates/common/partials/_navbar.html:30
+msgid "Abrir Menu Principal"
+msgstr "Open Main Menu"
+
+#: common/templates/common/partials/_navbar.html:35
+#: common/templates/common/partials/_navbar.html:49
+msgid "MENU PRINCIPAL"
+msgstr "MAIN MENU"
+
+#: common/templates/common/partials/_navbar.html:50
+msgid "Fechar Menu"
+msgstr "Close Menu"
+
+#: common/templates/common/partials/_navbar.html:58
+msgid "Página inicial"
+msgstr "Home"
+
+#: common/templates/common/partials/_navbar.html:62
+#: common/templatetags/common_tags.py:14
+#: homepage/templates/homepage/index.html:44
+#: homepage/templates/homepage/indicadores.html:7
+msgid "Indicadores Gerais"
+msgstr "Key Indicators"
+
+#: common/templates/common/partials/_navbar.html:68
+#: common/templatetags/common_tags.py:17
+#: homepage/templates/homepage/index.html:47
+msgid "Pesquisa"
+msgstr "Research"
+
+#: common/templates/common/partials/_navbar.html:80
+#: common/templatetags/common_tags.py:18
+#: homepage/templates/homepage/indicadores.html:36
+#: openalex/templates/openalex/index.html:49
+msgid "Produção"
+msgstr "Output"
+
+#: common/templates/common/partials/_navbar.html:81
+#: common/templatetags/common_tags.py:19
+#: openalex/templates/openalex/index.html:76
+msgid "Impacto"
+msgstr "Impact"
+
+#: common/templates/common/partials/_navbar.html:82
+#: common/templatetags/common_tags.py:20
+#: openalex/templates/openalex/index.html:112
+msgid "Colaboração"
+msgstr "Collaboration"
+
+#: common/templates/common/partials/_navbar.html:89
+#: homepage/templates/homepage/index.html:50
+msgid "Pós-Graduação: Pessoal"
+msgstr "Graduate Studies: People"
+
+#: common/templates/common/partials/_navbar.html:101
+#: common/templatetags/common_tags.py:22
+#: homepage/templates/homepage/indicadores.html:73
+#: sucupira/templates/sucupira/pessoal/index.html:50 sucupira/views.py:117
+msgid "Discentes"
+msgstr "Students"
+
+#: common/templates/common/partials/_navbar.html:102
+#: common/templatetags/common_tags.py:23
+#: homepage/templates/homepage/indicadores.html:62
+#: sucupira/templates/sucupira/pessoal/index.html:76 sucupira/views.py:118
+msgid "Docentes"
+msgstr "Faculty"
+
+#: common/templates/common/partials/_navbar.html:109
+#: homepage/templates/homepage/index.html:53
+msgid "Pós-Graduação: Programas"
+msgstr "Graduate Studies: Programs"
+
+#: common/templates/common/partials/_navbar.html:121
+#: common/templatetags/common_tags.py:25
+msgid "Geral"
+msgstr "Overview"
+
+#: common/templates/common/partials/_navbar.html:122
+#: common/templatetags/common_tags.py:26
+msgid "Individual"
+msgstr "Individual"
+
+#: common/templates/common/partials/_navbar.html:129
+#: common/templatetags/common_tags.py:27
+#: homepage/templates/homepage/index.html:56
+#: homepage/templates/homepage/indicadores.html:87
+msgid "Rankings"
+msgstr "Rankings"
+
+#: common/templates/common/partials/_navbar.html:141
+#: common/templatetags/common_tags.py:28
+msgid "Acadêmicos"
+msgstr "Academic"
+
+#: common/templates/common/partials/_navbar.html:142
+#: common/templatetags/common_tags.py:29
+msgid "Sustentabilidade"
+msgstr "Sustainability"
+
+#: common/templates/common/partials/_navbar.html:147
+#: common/templatetags/common_tags.py:15
+#: homepage/templates/homepage/cartilhas.html:37
+#: homepage/templates/homepage/index.html:59
+msgid "Cartilhas do GID"
+msgstr "GID Booklets"
+
+#: common/templates/common/partials/_navbar.html:156
+msgid "Painéis Dinâmicos"
+msgstr "Dynamic Dashboards"
+
+#: common/templates/common/partials/_navbar.html:183
+msgid "Painel de Administração"
+msgstr "Admin Panel"
+
+#: common/templates/common/partials/filtros/_filtro_agrupamento.html:5
+msgid "Agrupar por"
+msgstr "Group by"
+
+#: common/templates/common/partials/filtros/_filtro_agrupamento.html:8
+msgid "Total"
+msgstr "Total"
+
+#: common/templates/common/partials/filtros/_filtro_ano_final.html:4
+msgid "Ano Final"
+msgstr "End Year"
+
+#: common/templates/common/partials/filtros/_filtro_ano_inicial.html:4
+msgid "Ano Inicial"
+msgstr "Start Year"
+
+#: common/templates/common/partials/filtros/_filtro_ano_unico.html:4
+msgid "Selecione o Ano"
+msgstr "Select Year"
+
+#: common/templates/common/partials/filtros/_filtro_bolsa_produtividade.html:4
+msgid "Bolsa Produtividade"
+msgstr "Productivity Grant"
+
+#: common/templates/common/partials/filtros/_filtro_bolsa_produtividade.html:6
+#: common/templates/common/partials/filtros/_filtro_categoria_docente.html:7
+#: common/templates/common/partials/filtros/_filtro_conceito_programa.html:8
+#: common/templates/common/partials/filtros/_filtro_grande_area.html:7
+#: common/templates/common/partials/filtros/_filtro_modalidade.html:7
+#: common/templates/common/partials/filtros/_filtro_situacao.html:8
+msgid "Todas"
+msgstr "All"
+
+#: common/templates/common/partials/filtros/_filtro_categoria_docente.html:5
+msgid "Categoria do Docente"
+msgstr "Faculty Category"
+
+#: common/templates/common/partials/filtros/_filtro_conceito_programa.html:6
+#: common/templates/common/partials/filtros/_filtro_grande_area.html:5
+msgid "Grande Área"
+msgstr "Broad Area"
+
+#: common/templates/common/partials/filtros/_filtro_grau_curso.html:6
+msgid "Grau do Curso"
+msgstr "Degree Level"
+
+#: common/templates/common/partials/filtros/_filtro_grau_curso.html:8
+msgid "Todos"
+msgstr "All"
+
+#: common/templates/common/partials/filtros/_filtro_limite.html:4
+msgid "Número de Países"
+msgstr "Number of Countries"
+
+#: common/templates/common/partials/filtros/_filtro_metrica_impacto.html:3
+msgid "Métrica de impacto"
+msgstr "Impact metric"
+
+#: common/templates/common/partials/filtros/_filtro_modalidade.html:5
+msgid "Modalidade do Programa"
+msgstr "Program Type"
+
+#: common/templates/common/partials/filtros/_filtro_ranking_escopo.html:3
+msgid "Escopo Geográfico"
+msgstr "Geographic Scope"
+
+#: common/templates/common/partials/filtros/_filtro_ranking_nome.html:5
+msgid "Ranking"
+msgstr "Ranking"
+
+#: common/templates/common/partials/filtros/_filtro_ranking_ods.html:5
+msgid "ODS"
+msgstr "SDG"
+
+#: common/templates/common/partials/filtros/_filtro_ranking_ods.html:8
+msgid "Geral / Consolidado"
+msgstr "Overall / Consolidated"
+
+#: common/templates/common/partials/filtros/_filtro_situacao.html:6
+msgid "Situação"
+msgstr "Status"
+
+#: common/templates/common/partials/filtros/_filtro_tipo_grafico.html:4
+msgid "Tipo de Gráfico"
+msgstr "Chart Type"
+
+#: common/templates/common/partials/filtros/_filtro_tipo_grafico.html:6
+msgid "Barras"
+msgstr "Bars"
+
+#: common/templates/common/partials/filtros/_filtro_tipo_grafico.html:7
+msgid "Linhas"
+msgstr "Lines"
+
+#: common/templatetags/common_tags.py:16
+#: homepage/templates/homepage/creditos.html:55
+msgid "Créditos"
+msgstr "Credits"
+
+#: common/templatetags/common_tags.py:21
+msgid "Pessoal"
+msgstr "People"
+
+#: common/templatetags/common_tags.py:24
+msgid "Programas"
+msgstr "Programs"
+
+#: common/templatetags/common_tags.py:62
+msgid "Início"
+msgstr "Home"
+
+#: homepage/templates/homepage/cartilhas.html:6
+msgid "O GID"
+msgstr "About GID"
+
+#: homepage/templates/homepage/cartilhas.html:9
+msgid ""
+"O Escritório de Gestão de Indicadores de Desempenho (<a "
+"href=\"https://pr2.ufrj.br/gid/\">GID</a>) foi criado em 2022 e é vinculado "
+"à Pró-Reitoria de Pós-Graduação e Pesquisa (<a "
+"href=\"https://pr2.ufrj.br/\">PR-2</a>) da UFRJ. Sua missão é levantar, "
+"organizar e fazer conversar os dados de uma universidade multicampi e "
+"multidisciplinar, transformando-os em informação útil para a gestão e para a"
+" sociedade."
+msgstr ""
+"The Performance Indicators Management Office (<a "
+"href=\"https://pr2.ufrj.br/gid/\">GID</a>) was created in 2022 and is part "
+"of UFRJ's Office of the Vice-Rector for Graduate Studies and Research (<a "
+"href=\"https://pr2.ufrj.br/\">PR-2</a>). Its mission is to gather, organize "
+"and connect the data of a multi-campus, multidisciplinary university, "
+"turning them into useful information for management and for society."
+
+#: homepage/templates/homepage/cartilhas.html:18
+msgid ""
+"A equipe do GID é responsável pela coleta e curadoria dos dados submetidos "
+"aos rankings acadêmicos e de sustentabilidade, integrando informações de "
+"graduação, pós-graduação, pessoal, extensão e diversos outros setores da "
+"UFRJ. Além disso, o escritório acompanha iniciativas ligadas aos Objetivos "
+"de Desenvolvimento Sustentável (ODS) e desenvolve este painel, construído "
+"inteiramente com dados e ferramentas abertas."
+msgstr ""
+"The GID team is responsible for collecting and curating the data submitted "
+"to academic and sustainability rankings, integrating information on "
+"undergraduate and graduate education, staff, outreach and many other areas "
+"of UFRJ. The office also follows initiatives related to the Sustainable "
+"Development Goals (SDGs) and develops this dashboard, built entirely with "
+"open data and open tools."
+
+#: homepage/templates/homepage/cartilhas.html:27
+msgid ""
+"Para apresentar essa atuação de forma acessível, o GID elaborou uma série de"
+" cartilhas informativas, cada uma dedicada a um tema distinto."
+msgstr ""
+"To present this work in an accessible way, GID has produced a series of "
+"informative booklets, each dedicated to a different topic. The booklets are "
+"available in Portuguese only."
+
+#: homepage/templates/homepage/cartilhas.html:42
+msgid ""
+"Cartilha 1: Rankings Acadêmicos: Gestão de Indicadores na UFRJ e a "
+"contribuição do GID"
+msgstr ""
+"Booklet 1: Academic Rankings: Indicator Management at UFRJ and GID's "
+"contribution"
+
+#: homepage/templates/homepage/cartilhas.html:43
+msgid ""
+"A história da UFRJ e do GID, o que são os rankings universitários e como "
+"funcionam o Clarivate Global Institutional Profiles Project, o THE, o QS e o"
+" Ranking de Xangai."
+msgstr ""
+"The history of UFRJ and GID, what university rankings are, and how the "
+"Clarivate Global Institutional Profiles Project, THE, QS and the Shanghai "
+"Ranking work."
+
+#: homepage/templates/homepage/cartilhas.html:48
+msgid ""
+"Cartilha 2: Rankings de Sustentabilidade na UFRJ e a contribuição do GID"
+msgstr "Booklet 2: Sustainability Rankings at UFRJ and GID's contribution"
+
+#: homepage/templates/homepage/cartilhas.html:49
+msgid ""
+"O papel dos rankings de sustentabilidade como instrumento de autoavaliação e"
+" a participação da UFRJ no UI GreenMetric, no THE Impact e no QS "
+"Sustainability."
+msgstr ""
+"The role of sustainability rankings as a self-assessment tool, and UFRJ's "
+"participation in UI GreenMetric, THE Impact and QS Sustainability."
+
+#: homepage/templates/homepage/cartilhas.html:54
+msgid ""
+"Cartilha 3: A participação dos Programas de Pós-Graduação e a contribuição "
+"do GID nos indicadores da UFRJ"
+msgstr ""
+"Booklet 3: The participation of Graduate Programs and GID's contribution to "
+"UFRJ's indicators"
+
+#: homepage/templates/homepage/cartilhas.html:55
+msgid ""
+"A dimensão multicampi da UFRJ em números e como o GID integra dados de "
+"graduação, pós-graduação e pessoal para os rankings e para a gestão "
+"institucional."
+msgstr ""
+"UFRJ's multi-campus scale in numbers, and how GID integrates undergraduate, "
+"graduate and staff data for rankings and institutional management."
+
+#: homepage/templates/homepage/cartilhas.html:60
+msgid "Cartilha 4: O Selo ODS e a contribuição do GID"
+msgstr "Booklet 4: The SDG Seal and GID's contribution"
+
+#: homepage/templates/homepage/cartilhas.html:61
+msgid ""
+"Os Objetivos de Desenvolvimento Sustentável, o Selo ODS Educação, seus "
+"critérios e as iniciativas da UFRJ certificadas em 2025."
+msgstr ""
+"The Sustainable Development Goals, the SDG Education Seal, its criteria, and"
+" the UFRJ initiatives certified in 2025."
+
+#: homepage/templates/homepage/cartilhas.html:66
+msgid ""
+"Cartilha 5: O GID na internet: o Painel “Pós-Graduação e Pesquisa da UFRJ em"
+" Números”"
+msgstr ""
+"Booklet 5: GID online: the “UFRJ Graduate Studies and Research in Numbers” "
+"Dashboard"
+
+#: homepage/templates/homepage/cartilhas.html:67
+msgid ""
+"O propósito do painel, a estrutura de dados de cada seção, as tecnologias "
+"utilizadas e o compromisso com a ciência aberta e o software livre."
+msgstr ""
+"The purpose of the dashboard, the data structure of each section, the "
+"technologies used, and the commitment to open science and free software."
+
+#: homepage/templates/homepage/creditos.html:13
+msgid "Desenvolvimento"
+msgstr "Development"
+
+#: homepage/templates/homepage/creditos.html:17
+msgid ""
+"O Painel “PG e Pesquisa da UFRJ em números” foi desenvolvido ao longo do ano"
+" de 2025 de forma conjunta pela equipe do <a "
+"href='https://pr2.ufrj.br/gid/'>GID</a>. O projeto, desde sua concepção, "
+"visou culminar na elaboração de uma ferramenta útil à gestão e tomada de "
+"decisão institucional para a UFRJ. Em reuniões iniciais, definiu-se que o "
+"painel iria utilizar apenas ferramentas e dados abertos em seu "
+"desenvolvimento, tanto por questões de transparência quanto para evitar "
+"gastos perenes com licenças de softwares/bases de dados proprietários."
+msgstr ""
+"The “UFRJ Graduate Studies and Research in Numbers” Dashboard was developed "
+"jointly by the <a href='https://pr2.ufrj.br/gid/'>GID</a> team throughout "
+"2025. From its conception, the project aimed to deliver a tool useful for "
+"UFRJ's management and institutional decision-making. In the first meetings, "
+"it was decided that the dashboard would use only open tools and open data, "
+"both for transparency and to avoid recurring costs with proprietary "
+"software/database licenses."
+
+#: homepage/templates/homepage/creditos.html:25
+msgid ""
+"As reuniões mensais do GID foram utilizadas para tanto o acompanhamento "
+"quanto refinamento do projeto, assim como reuniões extras dedicadas "
+"exclusivamente à discutir algum aspecto específico da aplicação. Foi através"
+" do trabalho conjunto do grupo que foram definidas todas as características "
+"do painel, como as ferramentas e dados utilizados em seu desenvolvimento, "
+"assim como a estruturação de seu conteúdo. Por exemplo, a versão inicial do "
+"painel (que pode ser acessada através <a "
+"href=\"https://github.com/gavieira/ufrj_dashboard\">deste link</a>) "
+"utilizava o framework Python <a "
+"href=\"https://github.com/plotly/dash\">Dash</a>. Entretanto, a partir do "
+"feedback de toda a equipe, percebeu-se bem cedo no ciclo de desenvolvimento "
+"que iríamos necessitar de uma ferramenta mais versátil, o que desencadeou "
+"uma rápida migração da aplicação para <a "
+"href=\"https://github.com/django/django\">Django</a>, framework no qual a "
+"versão final do painel foi implementada."
+msgstr ""
+"GID's monthly meetings were used both to monitor and to refine the project, "
+"along with extra meetings devoted exclusively to specific aspects of the "
+"application. All of the dashboard's features, such as the tools and data "
+"used in its development and the structure of its content, were defined "
+"through the group's joint work. For example, the initial version of the "
+"dashboard (available at <a "
+"href=\"https://github.com/gavieira/ufrj_dashboard\">this link</a>) used the "
+"Python framework <a href=\"https://github.com/plotly/dash\">Dash</a>. "
+"However, feedback from the whole team made it clear early in the development"
+" cycle that we would need a more versatile tool, which led to a quick "
+"migration of the application to <a "
+"href=\"https://github.com/django/django\">Django</a>, the framework in which"
+" the final version of the dashboard was implemented."
+
+#: homepage/templates/homepage/creditos.html:36
+msgid ""
+"A definição das fontes de dados também foi amplamente decidida no decorrer "
+"de tais reuniões. Para dados de pesquisa, sempre se cogitou utilizar os "
+"dados da <a href=\"https://openalex.org/\">OpenAlex</a>. Por outro lado, nos"
+" estágios iniciais do projeto, planejava-se utilizar informações da "
+"plataforma <a href=\"https://graduação.ufrj.br/index.php/559-sistema-"
+"integrado-de-gestao-academica/164\">SIGA</a> como fonte de dados para os "
+"painéis de Pós-Graduação, algo que rapidamente se mostrou inviável após "
+"discussões internas do grupo. Logo, optamos por utilizar os <a "
+"href=\"https://dadosabertos.capes.gov.br\">Dados Abertos CAPES</a> para tais"
+" painéis."
+msgstr ""
+"The data sources were also largely decided during these meetings. For "
+"research data, <a href=\"https://openalex.org/\">OpenAlex</a> was always the"
+" intended source. On the other hand, in the early stages of the project, the"
+" plan was to use information from the <a "
+"href=\"https://graduação.ufrj.br/index.php/559-sistema-integrado-de-gestao-"
+"academica/164\">SIGA</a> platform as the data source for the Graduate "
+"Studies dashboards, which quickly proved unfeasible after internal "
+"discussions. We therefore chose to use <a "
+"href=\"https://dadosabertos.capes.gov.br\">CAPES Open Data</a> for those "
+"dashboards."
+
+#: homepage/templates/homepage/creditos.html:43
+msgid ""
+"Com a identificação rápida e eficiente do ônus e bônus de cada fonte de "
+"dados por meio do grupo, foi possível não apenas selecionar fontes de dados "
+"adequadas, como também estabelecer que tipos de visualizações poderiam ser "
+"extraídas dos dados, o que foi essencial para estabelecer estratégias de "
+"limpeza e organização dos mesmos. Ao final desse processo, obtivemos um "
+"rico, porém compacto (aprox. 725MB) banco de dados que mostra diversas "
+"facetas da Pesquisa e Pós-Graduação da UFRJ. O <i>dump</i> desse banco de "
+"dados está disponível publicamente <a "
+"href=\"https://zenodo.org/records/21283991\">neste link</a>."
+msgstr ""
+"By quickly and efficiently identifying the pros and cons of each data source"
+" as a group, it was possible not only to select suitable data sources but "
+"also to determine which kinds of visualizations could be extracted from the "
+"data, which was essential for defining strategies to clean and organize "
+"them. At the end of this process, we obtained a rich yet compact (approx. "
+"725MB) database showing many facets of Research and Graduate Studies at "
+"UFRJ. The <i>dump</i> of this database is publicly available <a "
+"href=\"https://zenodo.org/records/21283991\">at this link</a>."
+
+#: homepage/templates/homepage/creditos.html:48
+msgid ""
+"Em suma, o GID e a PR-2 esperam que o painel seja útil no sentido de "
+"auxiliar tomadas de decisão institucionais e que possamos continuar "
+"trabalhando junto à comunidade acadêmica da UFRJ para melhorar este painel e"
+" realizar cada vez mais seu potencial enquanto ferramenta de gestão. "
+"Qualquer feedback sobre o painel pode ser enviado para o email do GID: <a "
+"href=\"mailto:gid@pr2.ufrj.br\">gid@pr2.ufrj.br</a>."
+msgstr ""
+"In short, GID and PR-2 hope the dashboard will help support institutional "
+"decision-making, and that we can keep working with UFRJ's academic community"
+" to improve it and further realize its potential as a management tool. Any "
+"feedback about the dashboard can be sent to GID's email: <a "
+"href=\"mailto:gid@pr2.ufrj.br\">gid@pr2.ufrj.br</a>."
+
+#: homepage/templates/homepage/creditos.html:60
+msgid "Coordenação geral"
+msgstr "General coordination"
+
+#: homepage/templates/homepage/creditos.html:67
+msgid "Programação"
+msgstr "Programming"
+
+#: homepage/templates/homepage/creditos.html:74
+msgid "Levantamento de dados"
+msgstr "Data collection"
+
+#: homepage/templates/homepage/creditos.html:81
+msgid "Agradecimentos especiais"
+msgstr "Special thanks"
+
+#: homepage/templates/homepage/index.html:14
+msgid "PG e Pesquisa da UFRJ em números"
+msgstr "UFRJ Graduate Studies and Research in numbers"
+
+#: homepage/templates/homepage/index.html:18
+msgid ""
+"O Painel “PG e Pesquisa da UFRJ em números” apresenta informações relevantes"
+" sobre os dois pilares de sustentação da <a "
+"href=\"https://pr2.ufrj.br/\">PR2</a> da UFRJ, a pós-graduação e a pesquisa,"
+" oferecendo um panorama rico e útil tanto seja para a tomada de decisão na "
+"gestão de nossa instituição seja para o público geral que pode, a partir das"
+" análises temporais e com uso de filtros, conhecer e monitorar o desempenho "
+"da maior universidade pública do sistema federal nesses dois quesitos."
+msgstr ""
+"The “UFRJ Graduate Studies and Research in numbers” Dashboard presents "
+"relevant information on the two pillars of UFRJ's <a "
+"href=\"https://pr2.ufrj.br/\">PR2</a>, graduate studies and research, "
+"offering a rich and useful overview both for decision-making in the "
+"management of our institution and for the general public, who can use time-"
+"series analyses and filters to learn about and monitor the performance of "
+"the largest public university in the Brazilian federal system in these two "
+"areas."
+
+#: homepage/templates/homepage/index.html:26
+msgid ""
+"A construção deste Painel, que é resultado do esforço coletivo da equipe <a "
+"href=\"https://pr2.ufrj.br/gid\">GID</a>, priorizou o uso de ferramentas "
+"abertas disponíveis em Python e também de fontes abertas, como a Plataforma "
+"Sucupira e a base bibliográfica OpenAlex, das quais foram coletadas a maior "
+"parte das informações apresentadas aqui. Além disso, ao ter seu código-fonte"
+" disponível na íntegra no <a href=\"https://github.com/GID-UFRJ/gid-"
+"painel\">GitHub</a> e permitir a extração integral dos dados de cada uma das"
+" análises, o Painel está em completa sintonia com o conceito de "
+"transparência pública, na mesma direção de outras iniciativas da UFRJ e do "
+"governo federal."
+msgstr ""
+"Built through the collective effort of the <a "
+"href=\"https://pr2.ufrj.br/gid\">GID</a> team, this Dashboard prioritized "
+"open tools available in Python as well as open sources, such as the Sucupira"
+" Platform and the OpenAlex bibliographic database, from which most of the "
+"information presented here was collected. Moreover, with its full source "
+"code available on <a href=\"https://github.com/GID-UFRJ/gid-"
+"painel\">GitHub</a> and the complete data behind each analysis available for"
+" download, the Dashboard is fully aligned with the concept of public "
+"transparency, in line with other initiatives of UFRJ and the Brazilian "
+"federal government."
+
+#: homepage/templates/homepage/index.html:35
+msgid ""
+"Para melhor compreensão de todos, as visualizações completas das séries "
+"temporais acerca  da pesquisa e pós-graduação da UFRJ estão dispostas nas "
+"seguintes sessões:"
+msgstr ""
+"For ease of understanding, the complete time-series visualizations of UFRJ's"
+" research and graduate studies are organized into the following sections:"
+
+#: homepage/templates/homepage/indicadores.html:10
+msgid ""
+"Esta página compila vários Indicadores Chave de Desempenho (KPIs) da UFRJ no"
+" intuito de sumarizar as informações deste painel de forma abrangente e "
+"acessível."
+msgstr ""
+"This page brings together several of UFRJ's Key Performance Indicators "
+"(KPIs) to summarize the information in this dashboard in a comprehensive and"
+" accessible way."
+
+#: homepage/templates/homepage/indicadores.html:18
+msgid ""
+"Os cartões ao lado exibem o panorama atual da produção científica, dos "
+"programas de pós-graduação, do corpo docente e discente, além da posição "
+"institucional nos principais rankings acadêmicos internacionais."
+msgstr ""
+"The cards alongside show the current picture of scientific output, graduate "
+"programs, faculty and students, as well as the institution's position in the"
+" main international academic rankings."
+
+#: homepage/templates/homepage/indicadores.html:25
+#: sucupira/templates/sucupira/partials/pessoal/_aba_docentes_conteudo.html:20
+msgid "Nota:"
+msgstr "Note:"
+
+#: homepage/templates/homepage/indicadores.html:26
+msgid ""
+"Para explorar as séries temporais completas e aplicar filtros específicos, "
+"navegue pelos painéis temáticos detalhados disponíveis na barra de navegação"
+" ou na página inicial."
+msgstr ""
+"To explore the complete time series and apply specific filters, browse the "
+"detailed thematic dashboards available in the navigation bar or on the home "
+"page."
+
+#: homepage/templates/homepage/indicadores.html:47
+msgid "Programas de Pós-Graduação (PPGs)"
+msgstr "Graduate Programs (PPGs)"
+
+#: openalex/templates/openalex/impacto.html:25
+#: openalex/templates/openalex/impacto.html:30
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:58
+#: sucupira/templates/sucupira/posgrad/posgrad_ufrj.html:30
+msgid "NOTA:"
+msgstr "NOTE:"
+
+#: openalex/templates/openalex/impacto.html:25
+msgid ""
+"A contagem absoluta de citações é fortemente dependente do tempo decorrido "
+"desde a publicação. É esperado que o volume de citações seja menor nos anos "
+"mais recentes, pois a literatura exige uma janela de tempo para assimilar e "
+"citar novas pesquisas."
+msgstr ""
+"The absolute citation count strongly depends on the time elapsed since "
+"publication. Citation volumes are expected to be lower in recent years, as "
+"the literature needs time to absorb and cite new research."
+
+#: openalex/templates/openalex/impacto.html:30
+msgid ""
+"Um FWCI > 1.0 indica que o artigo recebeu mais citações do que a média "
+"mundial esperada para o seu ano e área de publicação. Artigos sem FWCI "
+"calculado pela OpenAlex não foram contabilizados no cálculo deste "
+"percentual."
+msgstr ""
+"An FWCI > 1.0 indicates that the article received more citations than the "
+"expected world average for its publication year and field. Articles without "
+"an FWCI calculated by OpenAlex were not included in this percentage."
+
+#: openalex/templates/openalex/index.html:7
+msgid "PESQUISA da UFRJ"
+msgstr "UFRJ RESEARCH"
+
+#: openalex/templates/openalex/index.html:10
+msgid ""
+"Os dados disponíveis neste painel foram coletados do <a "
+"href='https://openalex.org/'>OpenAlex</a>, uma base de dados de produção "
+"científica que organiza e disponibiliza centenas de milhões de  documentos "
+"científicos em diferentes formatos."
+msgstr ""
+"The data in this dashboard were collected from <a "
+"href='https://openalex.org/'>OpenAlex</a>, a scholarly database that "
+"organizes and provides hundreds of millions of scientific documents in "
+"different formats."
+
+#: openalex/templates/openalex/index.html:18
+msgid ""
+"Para recuperar os dados da UFRJ, foi utilizado o critério endereço de "
+"filiação dos autores. Assim, os dados desta seção incluem documentos com "
+"pelo menos uma autoria filiada à UFRJ. Os dados foram obtidos "
+"programaticamente a partir da <a href=\"https://docs.openalex.org/how-to-"
+"use-the-api/api-overview\">API da OpenAlex</a> e foram modelados para "
+"amarzenamento em um banco de dados relacional. A equipe do <a "
+"href=\"https://pr2.ufrj.br/gid/\">GID</a> atualiza esses dados a cada seis "
+"meses."
+msgstr ""
+"UFRJ's data were retrieved using the authors' affiliation address. Thus, the"
+" data in this section include documents with at least one author affiliated "
+"with UFRJ. The data were obtained programmatically from the <a "
+"href=\"https://docs.openalex.org/how-to-use-the-api/api-overview\">OpenAlex "
+"API</a> and modeled for storage in a relational database. The <a "
+"href=\"https://pr2.ufrj.br/gid/\">GID</a> team updates these data every six "
+"months."
+
+#: openalex/templates/openalex/index.html:29
+msgid ""
+"Para este painel, os dados estão apresentados em três blocos, Produção, "
+"Impacto e Colaboração. Para cada um deles selecionamos algumas variáveis que"
+" descrevem aspectos relevantes da pesquisa realizada na e pela UFRJ."
+msgstr ""
+"In this dashboard, the data are presented in three blocks: Output, Impact "
+"and Collaboration. For each of them, we selected variables that describe "
+"relevant aspects of the research carried out at and by UFRJ."
+
+#: openalex/templates/openalex/index.html:51
+msgid ""
+"<p> As áreas de conhecimento apresentadas nesta seção foram atribuídas pela "
+"OpenAlex, não sendo possível a comparação entre as áreas, pois os totais são"
+" impactados pelo número de periódicos que varia entre as áreas. </p> <p> Já "
+"os dados de tipo de acesso do periódico foram reagrupados em duas categorias"
+" (restrito e aberto) e, assim, é possível observar a adesão da UFRJ ao "
+"movimento de acesso aberto. A autoria correspondente foi incluída nesta "
+"seção, pois ela revela a real liderança da UFRJ na pesquisa publicada. </p>"
+msgstr ""
+"<p> The fields of knowledge shown in this section were assigned by OpenAlex."
+" Fields cannot be compared with one another, since the totals are affected "
+"by the number of journals, which varies across fields. </p> <p> Journal "
+"access type data were regrouped into two categories (closed and open), "
+"making it possible to observe UFRJ's adherence to the open access movement. "
+"Corresponding authorship was included in this section because it reveals "
+"UFRJ's actual leadership in published research. </p>"
+
+#: openalex/templates/openalex/index.html:70
+msgid ""
+"Inclui os totais da produção científica da UFRJ segundo ano de publicação, "
+"tipo de documento, área, tipo de acesso e autoria correspondente."
+msgstr ""
+"Includes totals of UFRJ's scientific output by publication year, document "
+"type, field, access type and corresponding authorship."
+
+#: openalex/templates/openalex/index.html:78
+msgid ""
+"<p> Importante destacar que a citação não é sinônimo de qualidade da "
+"pesquisa publicada, mas do impacto ou da visibilidade dela. Há inúmeros "
+"fatores que contribuem para o aumento de citação de uma pesquisa publicada "
+"(<a href='https://pubmed.ncbi.nlm.nih.gov/25272615/'>Erikson & Erlandson, "
+"2014</a>). </p> <p> Já o Índice H, originalmente de um/a determinado/a "
+"autor/a, pode ser utilizado para a análise de qualquer conjunto de "
+"documentos (<a href='https://pubmed.ncbi.nlm.nih.gov/21839937/'>Jones et "
+"al., 2011</a>), leva em conta duas variáveis, a produção e a citação, e "
+"permite observar a produção-impacto sem a contribuição dos <i>outliers</i>. "
+"<a href='https://wp.ufpel.edu.br/labserg/um-texto-util-para-entender-o-h-"
+"index/'>Este texto</a> explica em detalhes as origens do índice H e como "
+"calculá-lo. </p> <p> Para uma comparação justa entre diferentes disciplinas,"
+" utiliza-se o <strong>FWCI</strong> (<i>Field-Weighted Citation Impact</i>)."
+" Esta métrica normaliza as citações, comparando o artigo com a média mundial"
+" esperada para publicações do mesmo ano, tipo de documento e área de "
+"conhecimento. Um valor superior a 1,0 indica que o artigo ou conjunto "
+"analisado possui um impacto acima da média global. <a "
+"href='https://docs.openalex.org/api-entities/works/work-object#fwci' "
+"target='_blank'>Saiba mais sobre a metodologia da métrica</a>. </p>"
+msgstr ""
+"<p> It is important to note that citations are not a synonym for the quality"
+" of published research, but rather for its impact or visibility. Many "
+"factors contribute to increasing the citations of a published work (<a "
+"href='https://pubmed.ncbi.nlm.nih.gov/25272615/'>Erikson & Erlandson, "
+"2014</a>). </p> <p> The H-index, originally defined for an individual "
+"author, can be used to analyze any set of documents (<a "
+"href='https://pubmed.ncbi.nlm.nih.gov/21839937/'>Jones et al., 2011</a>). It"
+" takes two variables into account, output and citations, and shows output-"
+"impact without the contribution of <i>outliers</i>. <a "
+"href='https://wp.ufpel.edu.br/labserg/um-texto-util-para-entender-o-h-"
+"index/'>This text</a> (in Portuguese) explains in detail the origins of the "
+"H-index and how to calculate it. </p> <p> For a fair comparison across "
+"disciplines, the <strong>FWCI</strong> (<i>Field-Weighted Citation "
+"Impact</i>) is used. This metric normalizes citations by comparing the "
+"article with the expected world average for publications of the same year, "
+"document type and field. A value above 1.0 indicates that the article or set"
+" analyzed has an impact above the global average. <a "
+"href='https://docs.openalex.org/api-entities/works/work-object#fwci' "
+"target='_blank'>Learn more about the metric's methodology</a>. </p>"
+
+#: openalex/templates/openalex/index.html:104
+msgid ""
+"Inclui os diversas métricas de citação recebidos pela produção científica da"
+" UFRJ segundo o ano, a área do periódico e o tipo de acesso. Inclui também o"
+" Índice H da UFRJ segundo estas mesmas variáveis."
+msgstr ""
+"Includes several citation metrics for UFRJ's scientific output by year, "
+"journal field and access type. Also includes UFRJ's H-index by these same "
+"variables."
+
+#: openalex/templates/openalex/index.html:114
+msgid ""
+"<p> As análises permitem visualizar não apenas as parcerias da UFRJ, mas "
+"também eventual dependência seja de colaboradores estrangeiros seja de "
+"colaboradores brasileiros. </p>"
+msgstr ""
+"<p> These analyses show not only UFRJ's partnerships but also any dependence"
+" on either foreign or Brazilian collaborators. </p>"
+
+#: openalex/templates/openalex/index.html:127
+msgid ""
+"Inclui os totais por ano da produção com pelo menos uma autoria filiada a "
+"uma instituição estrangeira e com pelo menos uma autoria filiada a uma "
+"instituição brasileira; além das instituições estrangeiras e brasileiras</b>"
+" que mais assinaram em conjunto com a UFRJ."
+msgstr ""
+"Includes yearly totals of output with at least one author affiliated with a "
+"foreign institution and with at least one author affiliated with a Brazilian"
+" institution, as well as the foreign and Brazilian institutions</b> that co-"
+"authored most often with UFRJ."
+
+#: openalex/templatetags/openalex_tags.py:46
+#: openalex/templatetags/openalex_tags.py:80
+#: openalex/templatetags/openalex_tags.py:94
+#: openalex/templatetags/openalex_tags.py:159
+msgid "Acesso Aberto"
+msgstr "Open Access"
+
+#: openalex/templatetags/openalex_tags.py:47
+#: openalex/templatetags/openalex_tags.py:95
+msgid "Tipo de Documento"
+msgstr "Document Type"
+
+#: openalex/templatetags/openalex_tags.py:48
+#: openalex/templatetags/openalex_tags.py:79
+#: openalex/templatetags/openalex_tags.py:93
+#: openalex/templatetags/openalex_tags.py:160
+msgid "Domínio"
+msgstr "Domain"
+
+#: openalex/templatetags/openalex_tags.py:69
+msgid "Total de Citações"
+msgstr "Total Citations"
+
+#: openalex/templatetags/openalex_tags.py:70
+msgid "Média de Citações"
+msgstr "Mean Citations"
+
+#: openalex/templatetags/openalex_tags.py:71
+msgid "Mediana de Citações"
+msgstr "Median Citations"
+
+#: openalex/templatetags/openalex_tags.py:72
+msgid "Citações Acumuladas"
+msgstr "Cumulative Citations"
+
+#: openalex/templatetags/openalex_tags.py:73
+msgid "Índice H"
+msgstr "H-index"
+
+#: openalex/templatetags/openalex_tags.py:74
+msgid "% Artigos com FWCI > 1"
+msgstr "% Articles with FWCI > 1"
+
+#: openalex/templatetags/openalex_tags.py:104
+#: openalex/templatetags/openalex_tags.py:122
+msgid "Abrangência"
+msgstr "Scope"
+
+#: openalex/templatetags/openalex_tags.py:107
+#: openalex/templatetags/openalex_tags.py:125
+msgid "Nacional"
+msgstr "National"
+
+#: openalex/templatetags/openalex_tags.py:108
+#: openalex/templatetags/openalex_tags.py:126
+msgid "Internacional"
+msgstr "International"
+
+#: openalex/templatetags/openalex_tags.py:134
+msgid "Mostrar"
+msgstr "Show"
+
+#: rankings/templates/rankings/academicos.html:9
+msgid "Rankings Acadêmicos"
+msgstr "Academic Rankings"
+
+#: rankings/templates/rankings/index.html:6
+msgid "RANKINGS"
+msgstr "RANKINGS"
+
+#: rankings/templates/rankings/index.html:9
+msgid ""
+"Este painel visa detalhar o desempenho da UFRJ em alguns rankings "
+"internacionais. Os dados apresentados são resultado da submissão de diversos"
+" indicadores, todos coletados e organizados pela equipe <a "
+"href=\"https://pr2.ufrj.br/gid/\">GID</a>.  Para este painel, a "
+"classificação da UFRJ em cada um dos rankings foi coletada de forma manual "
+"nos respectivos sites e são apresentados na forma de séries temporais, "
+"permitindo observar o desempenho da UFRJ ao longo dos anos para cada "
+"ranking."
+msgstr ""
+"This dashboard details UFRJ's performance in several international rankings."
+" The data presented result from the submission of numerous indicators, all "
+"collected and organized by the <a href=\"https://pr2.ufrj.br/gid/\">GID</a> "
+"team. For this dashboard, UFRJ's position in each ranking was collected "
+"manually from the respective websites and is presented as time series, "
+"showing UFRJ's performance over the years in each ranking."
+
+#: rankings/templates/rankings/index.html:17
+msgid ""
+"Importante destacar que cada ranking pode apresentar múltiplos escopos "
+"geográficos, o que permite avaliar a posição da UFRJ contra subconjuntos "
+"específicos de outras instituições. Também destaca-se que alguns rankings "
+"não apresentam a posição da instituição, mas uma faixa de posições na qual "
+"ela se enquadra (e.g. 100-150). Nesse caso, os gráficos apresentam duas "
+"linhas: uma para a posição máxima e outra para a mínima, representando assim"
+" o intervalo de posições que a insituição pode estar ocupando."
+msgstr ""
+"Note that each ranking may have multiple geographic scopes, which makes it "
+"possible to assess UFRJ's position against specific subsets of other "
+"institutions. Also note that some rankings do not give the institution's "
+"exact position, but a range of positions in which it falls (e.g. 100-150). "
+"In that case, the charts show two lines, one for the highest and one for the"
+" lowest position, representing the range of positions the institution may "
+"occupy."
+
+#: rankings/templates/rankings/index.html:28
+msgid "Rankings acadêmicos"
+msgstr "Academic rankings"
+
+#: rankings/templates/rankings/index.html:31
+msgid ""
+"Este painel aborda o desempenho da UFRJ em rankings acadêmicos, dentre os "
+"quais temos:"
+msgstr ""
+"This dashboard covers UFRJ's performance in academic rankings, including:"
+
+#: rankings/templates/rankings/index.html:39
+msgid ""
+"<a href=\"https://www.timeshighereducation.com/world-university-"
+"rankings\"><strong>Times Higher Education World University Rankings (THE "
+"Rankings)</strong></a>: Considerado um dos rankings acadêmicos mais "
+"tradicionais, o THE Rankings foi criado em 2004 no Reino Unido, surgindo de "
+"uma parceria entre a revista Times Higher Education e a empresa de dados "
+"Quacquarelli Symonds (QS), ambas especializadas em ensino superior. Ele "
+"combina medidas quantitativas de pesquisa e ensino com dados de reputação "
+"acadêmica, obtidos através de uma pesquisa global com milhares de docentes."
+msgstr ""
+"<a href=\"https://www.timeshighereducation.com/world-university-"
+"rankings\"><strong>Times Higher Education World University Rankings (THE "
+"Rankings)</strong></a>: Considered one of the most traditional academic "
+"rankings, the THE Rankings was created in 2004 in the United Kingdom as a "
+"partnership between Times Higher Education magazine and the data company "
+"Quacquarelli Symonds (QS), both specialized in higher education. It combines"
+" quantitative measures of research and teaching with academic reputation "
+"data obtained from a global survey of thousands of academics."
+
+#: rankings/templates/rankings/index.html:49
+msgid ""
+"<a href=\"https://www.topuniversities.com/university-"
+"rankings\"><strong>Quacquarelli Symonds World University Rankings "
+"(QS)</strong></a>: Embora tenha começado em parceria com o THE, o QS se "
+"tornou um ranking independente em 2010, com base em Londres. Após a "
+"separação, a Quacquarelli Symonds reformulou a metodologia de seu ranking, "
+"atribuindo um peso consideravelmente maior à reputação. Ele também se "
+"destaca por incluir a reputação entre empregadores."
+msgstr ""
+"<a href=\"https://www.topuniversities.com/university-"
+"rankings\"><strong>Quacquarelli Symonds World University Rankings "
+"(QS)</strong></a>: Although it began as a partnership with THE, QS became an"
+" independent ranking in 2010, based in London. After the split, Quacquarelli"
+" Symonds reformulated its ranking methodology, giving considerably more "
+"weight to reputation. It also stands out for including employer reputation."
+
+#: rankings/templates/rankings/index.html:58
+msgid ""
+"<a href=\"https://www.shanghairanking.com\"><strong>Academic Ranking of "
+"World Universities (AWRU ou Shangai Ranking)</strong></a>: Popularmente "
+"conhecido como Shangai Ranking, o AWRU foi criado em 2003, na Universidade "
+"Jiao Tong de Xangai, na China. O objetivo original não era criar um ranking "
+"global para o público, mas sim uma ferramenta interna para o governo chinês."
+" Por meio da comparação do desempenho das universidades chinesas com as "
+"melhores do mundo, seria possível identificar aspectos onde as instituições "
+"chinesas poderiam melhorar e, assim, acelerar seu desenvolvimento. Graças a "
+"isso, o ranking é muito focado pesquisa de alto impacto, como o número de "
+"prêmios Nobel e publicações em revistas científicas de elite."
+msgstr ""
+"<a href=\"https://www.shanghairanking.com\"><strong>Academic Ranking of "
+"World Universities (ARWU or Shanghai Ranking)</strong></a>: Popularly known "
+"as the Shanghai Ranking, ARWU was created in 2003 at Shanghai Jiao Tong "
+"University, China. Its original goal was not to create a global ranking for "
+"the public, but an internal tool for the Chinese government. By comparing "
+"the performance of Chinese universities with the best in the world, it would"
+" be possible to identify areas where Chinese institutions could improve and "
+"thus accelerate their development. As a result, the ranking focuses heavily "
+"on high-impact research, such as the number of Nobel prizes and publications"
+" in elite scientific journals."
+
+#: rankings/templates/rankings/index.html:69
+msgid ""
+"<a href=\"https://cwur.org/\"><strong>Center for World University Rankings "
+"(CWUR)</strong></a>: É um ranking global que se destaca por sua metodologia "
+"que não depende de dados fornecidos pelas próprias instituições. Baseado em "
+"dados públicos, ele avalia as universidades em quatro áreas principais: "
+"Qualidade da Educação (sucesso dos ex-alunos), Empregabilidade, Qualidade do"
+" Corpo Docente e Desempenho em Pesquisa."
+msgstr ""
+"<a href=\"https://cwur.org/\"><strong>Center for World University Rankings "
+"(CWUR)</strong></a>: A global ranking notable for a methodology that does "
+"not rely on data supplied by the institutions themselves. Based on public "
+"data, it assesses universities in four main areas: Quality of Education "
+"(alumni success), Employability, Quality of Faculty and Research "
+"Performance."
+
+#: rankings/templates/rankings/index.html:78
+msgid "Rankings de sustentabilidade"
+msgstr "Sustainability rankings"
+
+#: rankings/templates/rankings/index.html:80
+msgid ""
+"Este painel visa detalhar o desempenho da UFRJ em rankings de "
+"sustentabilidade, dentre os quais temos:"
+msgstr ""
+"This dashboard details UFRJ's performance in sustainability rankings, "
+"including:"
+
+#: rankings/templates/rankings/index.html:88
+msgid ""
+"<a "
+"href=\"https://www.timeshighereducation.com/impactrankings\"><strong>Times "
+"Higher Education (THE) Impact Rankings</strong></a>: Ranking global que "
+"avalia o desempenho das universidades em relação aos 17 Objetivos de "
+"Desenvolvimento Sustentável (ODS) da ONU. Ele mede o impacto social e "
+"econômico da instituição em áreas como pesquisa, gestão, alcance comunitário"
+" e ensino."
+msgstr ""
+"<a "
+"href=\"https://www.timeshighereducation.com/impactrankings\"><strong>Times "
+"Higher Education (THE) Impact Rankings</strong></a>: A global ranking that "
+"assesses universities' performance against the UN's 17 Sustainable "
+"Development Goals (SDGs). It measures the institution's social and economic "
+"impact in areas such as research, stewardship, outreach and teaching."
+
+#: rankings/templates/rankings/index.html:97
+msgid ""
+"<a href=\"https://www.topuniversities.com/university-"
+"rankings/sustainability-rankings\"><strong>QS Sustainability "
+"Rankings</strong></a>: Ranking focado na sustentabilidade social e ambiental"
+" das instituições de ensino superior. Sua metodologia se divide em três "
+"categorias: Impacto Ambiental, Impacto Social e Governança, avaliando o "
+"papel da universidade na resolução de desafios globais."
+msgstr ""
+"<a href=\"https://www.topuniversities.com/university-"
+"rankings/sustainability-rankings\"><strong>QS Sustainability "
+"Rankings</strong></a>: A ranking focused on the social and environmental "
+"sustainability of higher education institutions. Its methodology is divided "
+"into three categories, Environmental Impact, Social Impact and Governance, "
+"assessing the university's role in tackling global challenges."
+
+#: rankings/templates/rankings/index.html:106
+msgid ""
+"<a href=\"https://greenmetric.ui.ac.id/ranking\"><strong>UI GreenMetric "
+"World University Ranking</strong></a>: Ranking internacional que avalia o "
+"compromisso e as ações das universidades em prol de um campus verde e da "
+"sustentabilidade ambiental. Sua metodologia foca em seis categorias de "
+"gestão operacional do campus: Infraestrutura, Energia e Mudanças Climáticas,"
+" Resíduos, Água, Transporte e Educação/Pesquisa em sustentabilidade."
+msgstr ""
+"<a href=\"https://greenmetric.ui.ac.id/ranking\"><strong>UI GreenMetric "
+"World University Ranking</strong></a>: An international ranking that "
+"assesses universities' commitment and actions toward a green campus and "
+"environmental sustainability. Its methodology focuses on six categories of "
+"campus operations: Setting and Infrastructure, Energy and Climate Change, "
+"Waste, Water, Transportation, and Education/Research on sustainability."
+
+#: rankings/templates/rankings/sustentabilidade.html:10
+msgid "Rankings de Sustentabilidade"
+msgstr "Sustainability Rankings"
+
+#: sucupira/templates/sucupira/partials/pessoal/_aba_docentes_conteudo.html:20
+msgid ""
+"Docentes são contabilizados uma única vez por área. Caso atuem em áreas "
+"distintas, serão contados em cada uma delas."
+msgstr ""
+"Faculty members are counted only once per area. If they work in different "
+"areas, they are counted in each of them."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_discentes_conteudo.html:9
+msgid "Contagem de discentes"
+msgstr "Student count"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_discentes_conteudo.html:16
+msgid "Média de meses para titulação"
+msgstr "Average months to degree"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_docentes_conteudo.html:6
+msgid "Contagem de docentes"
+msgstr "Faculty count"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:9
+msgid "Evolução do Conceito CAPES"
+msgstr "CAPES Rating over Time"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:18
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:38
+msgid "Os conceitos variam de 1 a 7, conforme a escala oficial da"
+msgstr "Ratings range from 1 to 7, according to the official scale of the"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:20
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:40
+msgid "Avaliação da CAPES"
+msgstr "CAPES Evaluation"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:23
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:43
+msgid "1 e 2:"
+msgstr "1 and 2:"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:23
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:43
+msgid "Desempenho insuficiente (implica descredenciamento)."
+msgstr "Insufficient performance (leads to deaccreditation)."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:24
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:44
+msgid "3 a 5:"
+msgstr "3 to 5:"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:24
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:44
+msgid "Desempenho de Regular a Muito Bom."
+msgstr "Performance from Fair to Very Good."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:25
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:45
+msgid "6 e 7:"
+msgstr "6 and 7:"
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:25
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:45
+msgid "Excelência e inserção internacional (exige nível de Doutorado)."
+msgstr "Excellence and international standing (requires a Doctoral program)."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:33
+msgid ""
+"Este gráfico mostra a evolução do conceito atribuído pela CAPES a este "
+"programa ao longo das avaliações. Eventuais gaps (espaços vazios) na linha "
+"indicam anos em que não houve avaliação ou dados disponíveis."
+msgstr ""
+"This chart shows how the rating assigned by CAPES to this program has "
+"changed across evaluations. Gaps in the line indicate years with no "
+"evaluation or no data available."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:48
+msgid ""
+"O conceito <b>A</b> significa ausência de conceito consolidado, comum em "
+"programas recém-criados."
+msgstr ""
+"Rating <b>A</b> means there is no consolidated rating yet, which is common "
+"in newly created programs."
+
+#: sucupira/templates/sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html:58
+#: sucupira/templates/sucupira/posgrad/posgrad_ufrj.html:30
+msgid ""
+"O conceito A indica ausência de nota consolidada pela CAPES no momento da "
+"coleta dos dados."
+msgstr ""
+"Rating A indicates that CAPES had no consolidated rating at the time the "
+"data were collected."
+
+#: sucupira/templates/sucupira/pessoal/index.html:9
+msgid "PÓS-GRADUAÇÃO: Pessoal"
+msgstr "GRADUATE STUDIES: People"
+
+#: sucupira/templates/sucupira/pessoal/index.html:11
+#: sucupira/templates/sucupira/posgrad/index.html:11
+msgid ""
+"<p> Apesar do portal de dados abertos apresentar dados desde o ano 2004, "
+"este painel utiliza apenas os registros a partir de 2013, ano no qual a "
+"coleta passou a ser realizada através da plataforma <a "
+"href='https://sucupira.capes.gov.br/'>Sucupira</a>. </p>"
+msgstr ""
+"<p> Although the open data portal has data since 2004, this dashboard only "
+"uses records from 2013 onwards, the year in which data collection started "
+"being done through the <a href='https://sucupira.capes.gov.br/'>Sucupira</a>"
+" platform. </p>"
+
+#: sucupira/templates/sucupira/pessoal/index.html:28
+#: sucupira/templates/sucupira/posgrad/index.html:25
+msgid ""
+"Os dados disponíveis neste painel foram coletados do Portal de Dados Abertos"
+" da Capes, que disponibiliza informações em série histórica sobre o corpo "
+"docente e discente de todos os programas de pós-graduação registrados no "
+"país (ver: https://dadosabertos.capes.gov.br/)"
+msgstr ""
+"The data in this dashboard were collected from the CAPES Open Data Portal, "
+"which provides historical series on the faculty and students of all graduate"
+" programs registered in Brazil (see: https://dadosabertos.capes.gov.br/)"
+
+#: sucupira/templates/sucupira/pessoal/index.html:36
+msgid ""
+"Para a recuperação dos dados de pessoal, ou seja do corpo docente e corpo "
+"discente vinculados à UFRJ, foram baixados todos os arquivos csv relativos à"
+" <a href=\"https://dadosabertos.capes.gov.br/organization/diretoria-de-"
+"avaliacao\">avaliação da Pós-Graduação</a> disponibilizados pela CAPES. "
+"Posteriormente, os registros relativos à UFRJ foram programaticamente "
+"extraídos de todos os arquivos através da linguagem Python. Os dados "
+"filtrados foram limpos e reestruturados, sendo posteriormente utilizados "
+"para a população do banco de dados utilizado para os painéis de pessoal e "
+"pós-graduação. À medida que a CAPES disponibilizar dados para anos mais "
+"recentes, a equipe do GID irá baixá-los, limpá-los e adicioná-los ao banco "
+"de dados para que as análises disponibilizadas estejam tão atualizadas "
+"quanto possível."
+msgstr ""
+"To retrieve the people data, that is, the faculty and students linked to "
+"UFRJ, all csv files related to the <a "
+"href=\"https://dadosabertos.capes.gov.br/organization/diretoria-de-"
+"avaliacao\">Graduate Studies evaluation</a> made available by CAPES were "
+"downloaded. The UFRJ records were then extracted programmatically from all "
+"files using Python. The filtered data were cleaned and restructured, and "
+"then used to populate the database behind the people and graduate studies "
+"dashboards. As CAPES releases data for more recent years, the GID team will "
+"download, clean and add them to the database so that the analyses are as up "
+"to date as possible."
+
+#: sucupira/templates/sucupira/pessoal/index.html:52
+msgid ""
+"<p> Para cada um destes grupos, é possível usar os filtros de: (a) "
+"nacionalidade (brasileira ou estrangeira), (b) sexo (feminino ou masculino),"
+" (c) faixa etária (de 19 ou menos a 70 ou mais anos, com as categorias "
+"intermediárias correspondendo a intervalos de 5 anos), (d) grande área e (e)"
+" situação do/a discente (concluinte, matriculado, etc…). Importante destacar"
+" que os dados sobre sexo dos discentes vinculados aos PPGs da UFRJ foram "
+"atribuídos pela equipe GID, uma vez que os dados originais da Capes não "
+"contém essa informação. Essa inferência foi feita a partir do dataset "
+"Gêneros dos Nomes, disponibilizado pelo projeto BrasilIO e extraído de dados"
+" oficiais do Censo 2010. Os dados descrevem a porcentagem de homens e "
+"mulheres que possuem um determinado primeiro nome. Caso a porcentagem de "
+"mulheres para um dado nome seja maior que o de homens, o nome é considerado "
+"feminino e vice-versa. Nomes não encontrados nesses dados são classificados "
+"como 'D' (sexo desconhecido). </p>"
+msgstr ""
+"<p> For each of these groups, the following filters are available: (a) "
+"nationality (Brazilian or foreign), (b) sex (female or male), (c) age group "
+"(from 19 or under to 70 or over, with intermediate categories in 5-year "
+"intervals), (d) broad area and (e) student status (graduated, enrolled, "
+"etc.). Note that the sex of students in UFRJ's graduate programs was "
+"assigned by the GID team, since the original CAPES data do not contain this "
+"information. This inference was based on the Gêneros dos Nomes dataset, "
+"provided by the BrasilIO project and derived from official 2010 Census data."
+" These data describe the percentage of men and women with a given first "
+"name. If the percentage of women for a name is higher than that of men, the "
+"name is considered female, and vice versa. Names not found in these data are"
+" classified as 'D' (unknown sex). </p>"
+
+#: sucupira/templates/sucupira/pessoal/index.html:70
+msgid ""
+"Inclui os totais de discentes segundo o ano de matrícula e de conclusão na "
+"PG em cada nível (mestrado ou doutorado) e tipo de programa (profissional ou"
+" acadêmico)."
+msgstr ""
+"Includes student totals by year of enrollment and graduation, for each level"
+" (master's or doctorate) and program type (professional or academic)."
+
+#: sucupira/templates/sucupira/pessoal/index.html:78
+msgid ""
+"<p> Para cada um destes grupos, é possível usar os filtros de: (a) "
+"nacionalidade (brasileira ou estrangeira), (b) sexo (feminino e masculino), "
+"(c) faixa etária (mesmas categorias dos discentes), (d) grande área, (e) "
+"tipo de programa (acdêmico ou profissional), e (f) categoria do/a docente "
+"(permanente, colaborador ou visitante). Tal como os discentes, os dados "
+"sobre sexo dos docentes vinculados às PPGs da UFRJ foram atribuídos pela "
+"equipe GID, uma vez que os dados originais da Capes não contém essa "
+"informação. </p>"
+msgstr ""
+"<p> For each of these groups, the following filters are available: (a) "
+"nationality (Brazilian or foreign), (b) sex (female and male), (c) age group"
+" (same categories as for students), (d) broad area, (e) program type "
+"(academic or professional), and (f) faculty category (permanent, "
+"collaborator or visiting). As with students, the sex of faculty in UFRJ's "
+"graduate programs was assigned by the GID team, since the original CAPES "
+"data do not contain this information. </p>"
+
+#: sucupira/templates/sucupira/pessoal/index.html:93
+msgid ""
+"Inclui os totais de docentes na PG. Inclui os totais de docentes por ano na "
+"PG. Para cada um destes grupos, é possível usar os filtros de: (a) "
+"nacionalidade (brasileira ou estrangeira), (b) sexo (feminino e masculino), "
+"(c) faixa etária (mesmas categorias dos discentes), (d) grande área, (e) "
+"tipo de programa (acdêmico ou profissional), e (f) categoria do/a docente "
+"(permanente, colaborador ou visitante). Tal como os discentes, os dados "
+"sobre sexo dos docentes vinculados às PPGs da UFRJ foram atribuídos pela "
+"equipe GID, uma vez que os dados originais da Capes não contém essa "
+"informação."
+msgstr ""
+"Includes yearly totals of graduate faculty. For each of these groups, the "
+"following filters are available: (a) nationality (Brazilian or foreign), (b)"
+" sex (female and male), (c) age group (same categories as for students), (d)"
+" broad area, (e) program type (academic or professional), and (f) faculty "
+"category (permanent, collaborator or visiting). As with students, the sex of"
+" faculty in UFRJ's graduate programs was assigned by the GID team, since the"
+" original CAPES data do not contain this information."
+
+#: sucupira/templates/sucupira/pessoal/pessoal_discentes.html:9
+msgid "Pessoal: Discentes"
+msgstr "People: Students"
+
+#: sucupira/templates/sucupira/pessoal/pessoal_discentes.html:10
+msgid "Análises sobre o corpo discente dos programas de pós-graduação."
+msgstr "Analyses of the student body of graduate programs."
+
+#: sucupira/templates/sucupira/pessoal/pessoal_docentes.html:9
+msgid "Pessoal: Docentes"
+msgstr "People: Faculty"
+
+#: sucupira/templates/sucupira/pessoal/pessoal_docentes.html:10
+msgid "Análises sobre o corpo docente dos programas de pós-graduação."
+msgstr "Analyses of the faculty of graduate programs."
+
+#: sucupira/templates/sucupira/posgrad/index.html:9
+msgid "PÓS-GRADUAÇÃO: Os Programas"
+msgstr "GRADUATE STUDIES: The Programs"
+
+#: sucupira/templates/sucupira/posgrad/index.html:33
+msgid ""
+"Para a recuperação dos dados dos programas foram baixados todos os arquivos "
+"csv relativos à <a "
+"href=\"https://dadosabertos.capes.gov.br/organization/diretoria-de-"
+"avaliacao\">avaliação da Pós-Graduação</a> disponibilizados pela CAPES. "
+"Posteriormente, os registros relativos à UFRJ foram programaticamente "
+"extraídos de todos os arquivos através da linguagem Python. Os dados "
+"filtrados foram limpos e reestruturados, sendo posteriormente utilizados "
+"para a população do banco de dados utilizado para os painéis de pessoal e "
+"pós-graduação. À medida que a CAPES disponibilizar dados para anos mais "
+"recentes, a equipe do GID irá baixá-los, limpá-los e adicioná-los ao banco "
+"de dados para que as análises disponibilizadas estejam tão atualizadas "
+"quanto possível."
+msgstr ""
+"To retrieve the program data, all csv files related to the <a "
+"href=\"https://dadosabertos.capes.gov.br/organization/diretoria-de-"
+"avaliacao\">Graduate Studies evaluation</a> made available by CAPES were "
+"downloaded. The UFRJ records were then extracted programmatically from all "
+"files using Python. The filtered data were cleaned and restructured, and "
+"then used to populate the database behind the people and graduate studies "
+"dashboards. As CAPES releases data for more recent years, the GID team will "
+"download, clean and add them to the database so that the analyses are as up "
+"to date as possible."
+
+#: sucupira/templates/sucupira/posgrad/index.html:43
+msgid ""
+"O conceito 'A' reflete o status de 'Aprovado' na Plataforma Sucupira. Este "
+"status é atribuído a Propostas de Cursos Novos (APCN) recém-autorizadas, que"
+" já estão em funcionamento, mas que aguardam sua primeira avaliação."
+msgstr ""
+"Rating 'A' reflects the 'Approved' (Aprovado) status on the Sucupira "
+"Platform. This status is assigned to recently authorized New Program "
+"Proposals (APCN) that are already running but are awaiting their first "
+"evaluation."
+
+#: sucupira/templates/sucupira/posgrad/index.html:50
+msgid ""
+"Para este painel, os dados estão apresentados em dois blocos, um com a visão"
+" geral do conjunto de programas e outro com informações individualizadas "
+"sobre os mesmos, para os quais foram selecionadas variáveis que descrevem "
+"aspectos relevantes sobre a Pós-Graduação na UFRJ."
+msgstr ""
+"In this dashboard, the data are presented in two blocks, one with an "
+"overview of all programs and another with information on each program "
+"individually, for which we selected variables that describe relevant aspects"
+" of Graduate Studies at UFRJ."
+
+#: sucupira/templates/sucupira/posgrad/index.html:60
+msgid "Programas - Geral"
+msgstr "Programs - Overview"
+
+#: sucupira/templates/sucupira/posgrad/index.html:63
+msgid ""
+"Inclui os totais de Programas de Pós-Graduação da UFRJ segundo o ano, o "
+"conceito Capes, a modalidade e a área do Programa."
+msgstr ""
+"Includes totals of UFRJ's Graduate Programs by year, CAPES rating, program "
+"type and area."
+
+#: sucupira/templates/sucupira/posgrad/index.html:69
+msgid "Programas - Individual"
+msgstr "Programs - Individual"
+
+#: sucupira/templates/sucupira/posgrad/index.html:72
+msgid ""
+"Inclui detalhes de cada Programa de Pós-Graduação, incluindo informações "
+"gerais do Programa (nome, ano de criação, área de avaliação, etc...), assim "
+"como a evolução do conceito Capes, média de meses para a titulação, total de"
+" discentes e de docentes, dentre outros indicadores."
+msgstr ""
+"Includes details of each Graduate Program, such as general information "
+"(name, year founded, evaluation area, etc.), as well as its CAPES rating "
+"over time, average months to degree, total students and faculty, among other"
+" indicators."
+
+#: sucupira/templates/sucupira/posgrad/posgrad_ufrj.html:16
+msgid "PPG's da UFRJ: Geral"
+msgstr "UFRJ Graduate Programs: Overview"
+
+#: sucupira/templates/sucupira/posgrad/posgrad_ufrj.html:17
+msgid ""
+"Dados sobre os Programas de Pós-Graduação da UFRJ considerados em conjunto."
+msgstr "Data on UFRJ's Graduate Programs taken as a whole."
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:10
+msgid "Não informado"
+msgstr "Not provided"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:11
+msgid "Nome não disponível"
+msgstr "Name not available"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:12
+msgid "Detalhes do Programa:"
+msgstr "Program Details:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:16
+msgid "Informações Gerais"
+msgstr "General Information"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:18
+msgid "Grande Área:"
+msgstr "Broad Area:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:19
+msgid "Área de Avaliação:"
+msgstr "Evaluation Area:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:20
+msgid "Ano de Início:"
+msgstr "Start Year:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:21
+msgid "Modalidade Atual:"
+msgstr "Current Type:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:22
+msgid "Conceito Atual:"
+msgstr "Current Rating:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:23
+msgid "Situação Atual:"
+msgstr "Current Status:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:24
+msgid "Último Ano com Dados:"
+msgstr "Last Year with Data:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:26
+msgid "Cursos Oferecidos:"
+msgstr "Degrees Offered:"
+
+#: sucupira/templates/sucupira/posgrad/ppg_detalhe.html:32
+msgid "Desde"
+msgstr "Since"
+
+#: sucupira/templates/sucupira/posgrad/ppgs.html:10
+msgid "PPG's da UFRJ: Individual"
+msgstr "UFRJ Graduate Programs: Individual"
+
+#: sucupira/templates/sucupira/posgrad/ppgs.html:11
+msgid "Dados sobre cada um dos Programas de Pós-Graduação da UFRJ."
+msgstr "Data on each of UFRJ's Graduate Programs."
+
+#: sucupira/templates/sucupira/posgrad/ppgs.html:16
+msgid "Programas de Pós-Graduação disponíveis:"
+msgstr "Available Graduate Programs:"
+
+#: sucupira/templates/sucupira/posgrad/ppgs.html:54
+msgid "Nenhum programa de pós-graduação encontrado."
+msgstr "No graduate programs found."
+
+#: sucupira/templatetags/sucupira_tags.py:19
+msgid "Sexo"
+msgstr "Sex"
+
+#: sucupira/templatetags/sucupira_tags.py:20
+msgid "Nacionalidade"
+msgstr "Nationality"
+
+#: sucupira/templatetags/sucupira_tags.py:21
+msgid "Faixa Etária"
+msgstr "Age Group"
+
+#: sucupira/templatetags/sucupira_tags.py:134
+msgid "Conceito CAPES"
+msgstr "CAPES Rating"
+
+#: sucupira/templatetags/sucupira_tags.py:135
+msgid "PPG em Rede"
+msgstr "Network Program"
+
+#: sucupira/views.py:104
+msgid "Sem Grande Área"
+msgstr "No Broad Area"
+
+#: sucupira/views.py:116
+msgid "Programa"
+msgstr "Program"
+
+#: sucupira/views.py:116
+msgid "Análise do Programa"
+msgstr "Program Analysis"
+
+#: sucupira/views.py:117
+msgid "Análise de Discentes"
+msgstr "Student Analysis"
+
+#: sucupira/views.py:118
+msgid "Análise de Docentes"
+msgstr "Faculty Analysis"
+
+#: templates/manutencao.html:6
+msgid "Sistema em Atualização"
+msgstr "System Update in Progress"
+
+#: templates/manutencao.html:31
+msgid "Atualizando os Indicadores"
+msgstr "Updating the Indicators"
+
+#: templates/manutencao.html:33
+msgid ""
+"Estamos processando a base de dados mais recente para garantir que os "
+"painéis reflitam as informações mais precisas. O sistema estará disponível "
+"novamente em alguns instantes."
+msgstr ""
+"We are processing the latest database to make sure the dashboards reflect "
+"the most accurate information. The system will be available again shortly."
+
+#: templates/manutencao.html:38
+msgid "Atualizando..."
+msgstr "Updating..."
+
+#: templates/manutencao.html:42
+msgid "Tentar Novamente"
+msgstr "Try Again"

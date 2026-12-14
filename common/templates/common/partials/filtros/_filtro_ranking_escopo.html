@@ -1,5 +1,6 @@
+{% load i18n %}
 <div class="col-md-3">
-    <label for="{{ grafico_id }}-escopo" class="form-label">Escopo Geográfico</label>
+    <label for="{{ grafico_id }}-escopo" class="form-label">{% translate "Escopo Geográfico" %}</label>
     <select id="{{ grafico_id }}-escopo" name="escopo" class="form-select">
         {% for escopo in escopos %}
             {# Lógica para marcar o padrão vindo da Tag ou View #}

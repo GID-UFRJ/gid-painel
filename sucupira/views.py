@@ -3,6 +3,7 @@
 from collections import defaultdict
 from django.http import HttpResponse, Http404
 from django.shortcuts import render, get_object_or_404
+from django.utils.translation import gettext as _
 from django.db.models import OuterRef, Subquery
 
 # IMPORTAÇÃO NATIVA DO DJANGO PARA O CACHE
@@ -100,7 +101,7 @@ def ppgs(request):
 
     agrupados = defaultdict(list)
     for programa in programas:
-        chave = programa.grande_area_nome or "Sem Grande Área"
+        chave = programa.grande_area_nome or _("Sem Grande Área")
         agrupados[chave].append(programa)
 
     return render(request, 'sucupira/posgrad/ppgs.html', {'programas_agrupados': dict(sorted(agrupados.items()))})
@@ -112,9 +113,9 @@ def ppg_detalhe(request, programa_id):
     p = Dispatcher(mapeamentos=MAPEAMENTOS_PPG_INDIVIDUAL)
     
     abas = [
-        {"id": "programa", "label": "Programa", "icone": "fas fa-graduation-cap", "titulo": "Análise do Programa", "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html"},
-        {"id": "discentes", "label": "Discentes", "icone": "fas fa-user-graduate", "titulo": "Análise de Discentes", "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_discentes_conteudo.html"},
-        {"id": "docentes", "label": "Docentes", "icone": "fas fa-chalkboard-teacher", "titulo": "Análise de Docentes", "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_docentes_conteudo.html"},
+        {"id": "programa", "label": _("Programa"), "icone": "fas fa-graduation-cap", "titulo": _("Análise do Programa"), "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_programa_conteudo.html"},
+        {"id": "discentes", "label": _("Discentes"), "icone": "fas fa-user-graduate", "titulo": _("Análise de Discentes"), "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_discentes_conteudo.html"},
+        {"id": "docentes", "label": _("Docentes"), "icone": "fas fa-chalkboard-teacher", "titulo": _("Análise de Docentes"), "template_name": "sucupira/partials/posgrad/ppg_detalhe/_aba_docentes_conteudo.html"},
     ]
     
     ultimo_ano_qs = AnoPrograma.objects.filter(programa_id=OuterRef('pk')).order_by('-ano__ano_valor')

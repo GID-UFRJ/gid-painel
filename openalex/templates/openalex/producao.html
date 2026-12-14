@@ -7,13 +7,15 @@
 
 <div class="row">
     <div class="col-md-12">
-        {% render_filtros_producao tipo="producao_por_ano" url_grafico="/pesquisa/graficos/producao_por_ano/" grafico_id="plot-producao-ano" spinner_id="spinner-producao" grafico_html=graf_01 plotter_name="openalex" nome_plot="producao_por_ano" %}
+        {% url 'openalex:grafico_generico_openalex' nome_plot='producao_por_ano' as url_producao_por_ano %}
+        {% render_filtros_producao tipo="producao_por_ano" url_grafico=url_producao_por_ano grafico_id="plot-producao-ano" spinner_id="spinner-producao" grafico_html=graf_01 plotter_name="openalex" nome_plot="producao_por_ano" %}
     </div>
 </div>
 
 <div class="row">
     <div class="col-md-12">
-        {% render_filtros_producao tipo="distribuicao_tematica" url_grafico="/pesquisa/graficos/distribuicao_tematica/" grafico_id="meu-sunburst" spinner_id="loading-sunburst" grafico_html=graf_02 plotter_name="openalex" nome_plot="distribuicao_tematica" %}
+        {% url 'openalex:grafico_generico_openalex' nome_plot='distribuicao_tematica' as url_distribuicao_tematica %}
+        {% render_filtros_producao tipo="distribuicao_tematica" url_grafico=url_distribuicao_tematica grafico_id="meu-sunburst" spinner_id="loading-sunburst" grafico_html=graf_02 plotter_name="openalex" nome_plot="distribuicao_tematica" %}
     </div>
 </div>
 

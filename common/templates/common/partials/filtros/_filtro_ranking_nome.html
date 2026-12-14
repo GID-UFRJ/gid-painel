@@ -1,7 +1,8 @@
+{% load i18n %}
 {# common/templates/common/partials/filtros/_filtro_ranking_nome.html #}
 
 <div class="col-md-3">
-    <label for="{{ grafico_id }}-ranking_nome" class="form-label">Ranking</label>
+    <label for="{{ grafico_id }}-ranking_nome" class="form-label">{% translate "Ranking" %}</label>
     
     <select id="{{ grafico_id }}-ranking_nome" 
             name="ranking_nome" 

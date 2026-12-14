@@ -1,9 +1,9 @@
 {# sucupira/templates/sucupira/partials/posgrad/_aba_docentes_conteudo.html #}
 
-{% load sucupira_tags %}
+{% load sucupira_tags i18n %}
 
 
-<h3 style="text-align: center;">Contagem de docentes</h3>
+<h3 style="text-align: center;">{% translate "Contagem de docentes" %}</h3>
 
 {% include "common/partials/_indice_graficos.html" with lista_sumario=plotter.sumario_agrupado.docentes %}
 

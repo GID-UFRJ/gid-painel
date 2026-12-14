@@ -1,4 +1,5 @@
 {% extends "common/base.html" %}
+{% load i18n %}
 
 {# Diz explicitamente para não renderizar o indice global nesta página #}
 {% block indice_global %}{% endblock %}
@@ -10,46 +11,52 @@
     <br>
     <div class="row justify-content-center">
         <div class="col-8">
-            <h2 class="text-center text-black">PG e Pesquisa da UFRJ em números</h2>
+            <h2 class="text-center text-black">{% translate "PG e Pesquisa da UFRJ em números" %}</h2>
             <br>
             <div class="text-black text-justify">
                 <p>
+                    {% blocktranslate trimmed %}
                     O Painel “PG e Pesquisa da UFRJ em números” apresenta informações relevantes sobre os dois pilares de sustentação da <a href="https://pr2.ufrj.br/">PR2</a> da UFRJ, 
                     a pós-graduação e a pesquisa, oferecendo um panorama rico e útil tanto seja para a tomada de decisão na gestão de nossa instituição 
                     seja para o público geral que pode, a partir das análises temporais e com uso de filtros, conhecer e monitorar o desempenho da maior 
                     universidade pública do sistema federal nesses dois quesitos.
+                    {% endblocktranslate %}
                 </p>
                 <p>
+                    {% blocktranslate trimmed %}
                     A construção deste Painel, que é resultado do esforço coletivo da equipe <a href="https://pr2.ufrj.br/gid">GID</a>, priorizou o uso de ferramentas abertas disponíveis em Python 
                     e também de fontes abertas, como a Plataforma Sucupira e a base bibliográfica OpenAlex, das quais foram coletadas a maior parte das informações apresentadas aqui. 
                     Além disso, ao ter seu código-fonte disponível na íntegra no <a href="https://github.com/GID-UFRJ/gid-painel">GitHub</a> e permitir a extração integral dos dados de cada uma das análises, 
                     o Painel está em completa sintonia com o conceito de transparência pública, na mesma direção de outras iniciativas da UFRJ e do governo federal.
+                    {% endblocktranslate %}
                 </p>
                 
                 <p class="mt-4 mb-4">
+                    {% blocktranslate trimmed %}
                     Para melhor compreensão de todos, as visualizações completas das séries temporais acerca  da pesquisa e
                     pós-graduação da UFRJ estão dispostas nas seguintes sessões:
+                    {% endblocktranslate %}
                 </p>
                 
 
                 <div class="d-flex flex-wrap justify-content-center">
                     <a href="{% url 'homepage:indicadores' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                        <i class="fas fa-chart-line"></i> Indicadores Gerais
+                        <i class="fas fa-chart-line"></i> {% translate "Indicadores Gerais" %}
                     </a>
                     <a href="{% url 'openalex:index' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                        <i class="fas fa-search"></i> Pesquisa
+                        <i class="fas fa-search"></i> {% translate "Pesquisa" %}
                     </a>
                     <a href="{% url 'pessoal:index' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                        <i class="fas fa-users"></i> Pós-Graduação: Pessoal
+                        <i class="fas fa-users"></i> {% translate "Pós-Graduação: Pessoal" %}
                     </a>
                     <a href="{% url 'posgrad:index' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                         <i class="fas fa-graduation-cap"></i> Pós-Graduação: Programas
+                         <i class="fas fa-graduation-cap"></i> {% translate "Pós-Graduação: Programas" %}
                     </a>
                     <a href="{% url 'rankings:index' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                        <i class="fas fa-trophy"></i> Rankings
+                        <i class="fas fa-trophy"></i> {% translate "Rankings" %}
                     </a>
                     <a href="{% url 'homepage:cartilhas' %}" class="btn btn-ufrj-blue mx-1 my-1">
-                        <i class="fas fa-book"></i> Cartilhas do GID
+                        <i class="fas fa-book"></i> {% translate "Cartilhas do GID" %}
                     </a>
                 </div>
 

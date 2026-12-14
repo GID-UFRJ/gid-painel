@@ -1,5 +1,6 @@
 # openalex/templatetags/openalex_tags.py
 from django import template
+from django.utils.translation import gettext as _
 from openalex.models import Year, WorkType
 
 register = template.Library()
@@ -42,9 +43,9 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
         
         # Agrupamentos que aparecem no dropdown do gráfico de barras
         agrupamentos_disponiveis = {
-            'Acesso Aberto': 'acesso_aberto',
-            'Tipo de Documento': 'tipo_documento',
-            'Domínio': 'dominio',
+            _('Acesso Aberto'): 'acesso_aberto',
+            _('Tipo de Documento'): 'tipo_documento',
+            _('Domínio'): 'dominio',
         }
 
     elif tipo == "distribuicao_tematica":
@@ -65,18 +66,18 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
         
         # Opções que aparecerão no dropdown de Métricas
         ctx["metricas_disponiveis"] = {
-            'Total de Citações': 'total_citacoes',
-            'Média de Citações': 'media',
-            'Mediana de Citações': 'mediana',
-            'Citações Acumuladas': 'total_citacoes_acumuladas',
-            'Índice H': 'hindex',
-            '% Artigos com FWCI > 1': 'fwci_acima_1'
+            _('Total de Citações'): 'total_citacoes',
+            _('Média de Citações'): 'media',
+            _('Mediana de Citações'): 'mediana',
+            _('Citações Acumuladas'): 'total_citacoes_acumuladas',
+            _('Índice H'): 'hindex',
+            _('% Artigos com FWCI > 1'): 'fwci_acima_1'
         }
         
         # Agrupamentos permitidos para esse gráfico específico
         agrupamentos_disponiveis = {
-            'Domínio': 'dominio',
-            'Acesso Aberto': 'acesso_aberto',
+            _('Domínio'): 'dominio',
+            _('Acesso Aberto'): 'acesso_aberto',
         }
     
     elif tipo == "evolucao_colaboracao":
@@ -89,9 +90,9 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
         
         # Agrupamentos permitidos para Evolução de Colaboração
         agrupamentos_disponiveis = {
-            'Domínio': 'dominio',
-            'Acesso Aberto': 'acesso_aberto',
-            'Tipo de Documento': 'tipo_documento',
+            _('Domínio'): 'dominio',
+            _('Acesso Aberto'): 'acesso_aberto',
+            _('Tipo de Documento'): 'tipo_documento',
         }
 
         request = context['request']
@@ -100,11 +101,11 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
             {
                 "id": "abrangencia_evolucao", # Sufixo ID
                 "name": "tipo_colaboracao", 
-                "label": "Abrangência",
+                "label": _("Abrangência"),
                 "col_class": "col-md-3",
                 "opcoes": {
-                    'Nacional': 'nacional',
-                    'Internacional': 'internacional',
+                    _('Nacional'): 'nacional',
+                    _('Internacional'): 'internacional',
                 },
                 "selecionado": request.GET.get('tipo_colaboracao', 'nacional') 
             }
@@ -118,11 +119,11 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
             {
                 "id": "abrangencia", # Sufixo do ID do HTML
                 "name": "tipo_colaboracao", # O parâmetro que vai pra URL
-                "label": "Abrangência",
+                "label": _("Abrangência"),
                 "col_class": "col-md-3",
                 "opcoes": {
-                    'Nacional': 'nacional',
-                    'Internacional': 'internacional',
+                    _('Nacional'): 'nacional',
+                    _('Internacional'): 'internacional',
                 },
                 # Pega o valor da URL, se não existir, usa 'nacional' como padrão
                 "selecionado": request.GET.get('tipo_colaboracao', 'nacional') 
@@ -130,7 +131,7 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
             {
                 "id": "limite",
                 "name": "limite",
-                "label": "Mostrar",
+                "label": _("Mostrar"),
                 "col_class": "col-md-2",
                 "opcoes": {
                     'Top 5': '5',
@@ -155,8 +156,8 @@ def render_filtros_producao(context, tipo, url_grafico, grafico_id, spinner_id, 
         # Agrupamentos permitidos para o Histograma de Citações
         # (Isso vai criar as barras empilhadas ou agrupadas dentro de cada "Bin")
         agrupamentos_disponiveis = {
-            'Acesso Aberto': 'acesso_aberto',
-            'Domínio': 'dominio', 
+            _('Acesso Aberto'): 'acesso_aberto',
+            _('Domínio'): 'dominio', 
         }
 
     ctx['lista_de_filtros'] = lista_de_filtros

@@ -1,9 +1,9 @@
-<span x-data="{ open: false }">
+{% load i18n %}<span x-data="{ open: false }">
     <a @click.prevent="open = !open" 
        href="javascript:void(0)" 
        class="text-decoration-none ms-1"
        style="color: #003366;"
-       title="Ver informações adicionais">
+       title="{% translate 'Ver informações adicionais' %}">
         <i class="fas fa-info-circle"></i>
     </a>
 

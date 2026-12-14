@@ -1,6 +1,7 @@
 {# common/partials/_layout_de_filtros_dinamico.html #}
 
 {% extends "common/partials/_grafico_com_filtros.html" %}
+{% load i18n %}
 
 i
 {% block filtros %}
@@ -28,8 +29,8 @@ i
     <div class="d-flex justify-content-end mt-3">
         <a x-bind:href="downloadUrl"
            class="btn btn-success" 
-           title="Baixar dados como CSV">
-            <i class="fas fa-file-csv me-2"></i> Baixar CSV
+           title="{% translate 'Baixar dados como CSV' %}">
+            <i class="fas fa-file-csv me-2"></i> {% translate "Baixar CSV" %}
         </a>
     </div>
 </div>

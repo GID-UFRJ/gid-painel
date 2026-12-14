@@ -16,11 +16,16 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from django.conf.urls.i18n import i18n_patterns
 from common.views import sincronizar_view
 
 urlpatterns = [
     path('admin/sincronizar/', sincronizar_view, name='sincronizar_dados'),
     path('admin/', admin.site.urls),
+]
+
+# Páginas do painel: em português sem prefixo (/pesquisa/) e em inglês com prefixo (/en/pesquisa/)
+urlpatterns += i18n_patterns(
     path('', include('common.urls')), # Verifique se esta linha existe
     path('', include('homepage.urls', namespace='homepage')),
     path('pessoal/', include('sucupira.urls', namespace='pessoal')),
@@ -28,4 +33,5 @@ urlpatterns = [
     path('graficos/', include('baseGraficos.urls')),
     path('pesquisa/', include('openalex.urls', namespace='openalex')),
     path('rankings/', include('rankings.urls', namespace='rankings')),
-]
+    prefix_default_language=False,
+)

@@ -1,32 +1,39 @@
 {% extends "common/base_index.html" %}
 
-{% load plot_tags %}
+{% load plot_tags i18n %}
 
 {% block conteudo_principal %}
 
-    <h4>Indicadores Gerais</h4>
+    <h4>{% translate "Indicadores Gerais" %}</h4>
 
     <p>
+        {% blocktranslate trimmed %}
         Esta página compila vários Indicadores Chave de Desempenho (KPIs)
         da UFRJ no intuito de sumarizar as informações deste painel de 
         forma abrangente e acessível.
+        {% endblocktranslate %}
     </p>
 
     <p>
+        {% blocktranslate trimmed %}
         Os cartões ao lado exibem o panorama atual da produção científica, dos programas de pós-graduação, 
         do corpo docente e discente, além da posição institucional nos principais rankings acadêmicos internacionais.
+        {% endblocktranslate %}
     </p>
 
     <p>
-        <strong>Nota:</strong> Para explorar as séries temporais completas e aplicar filtros específicos, 
+        <strong>{% translate "Nota:" %}</strong>
+        {% blocktranslate trimmed %}
+        Para explorar as séries temporais completas e aplicar filtros específicos, 
         navegue pelos painéis temáticos detalhados disponíveis na barra de navegação ou na página inicial.
+        {% endblocktranslate %}
     </p>
 
 {% endblock %} 
 
 {% block conteudo_secundario %}
 
-    <h5 class="mb-3"><i class="fas fa-search"></i> Produção</h5>
+    <h5 class="mb-3"><i class="fas fa-search"></i> {% translate "Produção" %}</h5>
     <hr class="hr-ufrj">
     
     <div class="row mb-5 justify-content-center">
@@ -37,7 +44,7 @@
     </div>
 
 
-    <h5 class="mb-3 mt-4"><i class="fas fa-graduation-cap"></i> Programas de Pós-Graduação (PPGs)</h5>
+    <h5 class="mb-3 mt-4"><i class="fas fa-graduation-cap"></i> {% translate "Programas de Pós-Graduação (PPGs)" %}</h5>
     <hr class="hr-ufrj">
     
     <div class="row mb-5">
@@ -52,7 +59,7 @@
     </div>
 
 
-    <h5 class="mb-3 mt-4"><i class="fas fa-chalkboard-teacher"></i> Docentes</h5>
+    <h5 class="mb-3 mt-4"><i class="fas fa-chalkboard-teacher"></i> {% translate "Docentes" %}</h5>
     <hr class="hr-ufrj">
     
     <div class="row mb-5">
@@ -63,7 +70,7 @@
     </div>
 
 
-    <h5 class="mb-3 mt-4"><i class="fas fa-user-graduate"></i> Discentes</h5>
+    <h5 class="mb-3 mt-4"><i class="fas fa-user-graduate"></i> {% translate "Discentes" %}</h5>
     <hr class="hr-ufrj">
     
     <div class="row mb-5">
@@ -77,7 +84,7 @@
     </div>
 
 
-    <h5 class="mb-3 mt-4"><i class="fas fa-trophy"></i> Rankings</h5>
+    <h5 class="mb-3 mt-4"><i class="fas fa-trophy"></i> {% translate "Rankings" %}</h5>
     <hr class="hr-ufrj">
     
     <div class="row mb-5 justify-content-center">

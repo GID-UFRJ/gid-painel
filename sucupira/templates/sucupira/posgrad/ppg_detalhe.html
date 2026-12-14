@@ -1,39 +1,41 @@
 {% extends 'common/base.html' %} 
 
-{% load common_tags %}
+{% load common_tags i18n %}
 
 {# Diz explicitamente para não renderizar o indice global nesta página #}
 {% block indice_global %}{% endblock %}
 
 
 {% block conteudo %}
-    <h1 class="mb-4">Detalhes do Programa: {{ programa.nm_programa_ies|default:"Nome não disponível" }}</h1>
+    {% translate "Não informado" as nao_informado %}
+    {% translate "Nome não disponível" as nome_indisponivel %}
+    <h1 class="mb-4">{% translate "Detalhes do Programa:" %} {{ programa.nm_programa_ies|default:nome_indisponivel }}</h1>
 
     <div class="card" style="width: 80%; margin-left: auto; margin-right: auto;">
         <div class="card-body">
-            <h5 class="card-title">Informações Gerais</h5>
+            <h5 class="card-title">{% translate "Informações Gerais" %}</h5>
             <ul>
-                <li><strong>Grande Área:</strong> {{ programa.grande_area_nome|default:"Não informado" }}</li>
-                <li><strong>Área de Avaliação:</strong> {{ programa.area_avaliacao_nome|default:"Não informado" }} ({{ programa.area_avaliacao_codigo|default:"Não informado" }})</li>
-                <li><strong>Ano de Início:</strong> {{ programa.an_inicio_programa|default:"Não informado" }}</li>
-                <li><strong>Modalidade Atual:</strong> {{ programa.modalidade_atual|default:"Não informado" }}</li>
-                <li><strong>Conceito Atual:</strong> {{ programa.conceito_atual|default:"Não informado" }}</li>
-                <li><strong>Situação Atual:</strong> {{ programa.situacao_atual|default:"Não informado" }}</li>
-                <li><strong>Último Ano com Dados:</strong> {{ programa.ultimo_ano|default:"Não informado" }}</li>
+                <li><strong>{% translate "Grande Área:" %}</strong> {{ programa.grande_area_nome|default:nao_informado }}</li>
+                <li><strong>{% translate "Área de Avaliação:" %}</strong> {{ programa.area_avaliacao_nome|default:nao_informado }} ({{ programa.area_avaliacao_codigo|default:nao_informado }})</li>
+                <li><strong>{% translate "Ano de Início:" %}</strong> {{ programa.an_inicio_programa|default:nao_informado }}</li>
+                <li><strong>{% translate "Modalidade Atual:" %}</strong> {{ programa.modalidade_atual|default:nao_informado }}</li>
+                <li><strong>{% translate "Conceito Atual:" %}</strong> {{ programa.conceito_atual|default:nao_informado }}</li>
+                <li><strong>{% translate "Situação Atual:" %}</strong> {{ programa.situacao_atual|default:nao_informado }}</li>
+                <li><strong>{% translate "Último Ano com Dados:" %}</strong> {{ programa.ultimo_ano|default:nao_informado }}</li>
                 <li>
-                    <strong>Cursos Oferecidos:</strong>
+                    <strong>{% translate "Cursos Oferecidos:" %}</strong>
                     {% if cursos %}
                         <ul>
                             {% for curso in cursos %}
                                 <li>{{ curso.grau_curso.nm_grau_curso }} 
                                     {% if curso.an_inicio_curso %}
-                                        (Desde {{ curso.an_inicio_curso }})
+                                        ({% translate "Desde" %} {{ curso.an_inicio_curso }})
                                     {% endif %}
                                 </li>
                             {% endfor %}
                         </ul>
                     {% else %}
-                        Não informado
+                        {{ nao_informado }}
                     {% endif %}
                 </li>
             </ul>

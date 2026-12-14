@@ -1,8 +1,9 @@
+{% load i18n %}
 {# common/templates/common/partials/filtros/_filtro_tipo_grafico.html #}
 <div class="col-md-2">
-    <label for="{{ grafico_id }}-tipo_grafico" class="form-label">Tipo de Gráfico</label>
+    <label for="{{ grafico_id }}-tipo_grafico" class="form-label">{% translate "Tipo de Gráfico" %}</label>
     <select id="{{ grafico_id }}-tipo_grafico" name="tipo_grafico" class="form-select">
-        <option value="barra" selected>Barras</option>
-        <option value="linha">Linhas</option>
+        <option value="barra" selected>{% translate "Barras" %}</option>
+        <option value="linha">{% translate "Linhas" %}</option>
     </select>
 </div>

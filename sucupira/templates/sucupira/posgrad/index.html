@@ -1,20 +1,20 @@
 {% extends "common/base_index.html" %}
 
-{% load i18n %} {# Carregado para podermos utilizar o bloco 'blocktrans'  #}
+{% load i18n %}
 
 
 {% block conteudo_principal %}
 
 <h4> 
-    PÓS-GRADUAÇÃO: Os Programas
+    {% translate "PÓS-GRADUAÇÃO: Os Programas" %}
 
-    {% blocktrans asvar principal_nota %}
+    {% blocktranslate trimmed asvar principal_nota %}
         <p>
             Apesar do portal de dados abertos apresentar dados desde o ano 2004, este painel utiliza apenas os registros a partir de 2013,
             ano no qual a coleta passou a ser realizada através da plataforma <a href='https://sucupira.capes.gov.br/'>Sucupira</a>.
 
         </p>
-    {% endblocktrans %}    
+    {% endblocktranslate %}    
 
     {% include "common/partials/_info_adicional.html" with texto=principal_nota %}
 
@@ -22,48 +22,59 @@
 </h4>
 
 <p>
+    {% blocktranslate trimmed %}
     Os dados disponíveis neste painel foram coletados do Portal de Dados Abertos da Capes, 
     que disponibiliza informações em série histórica sobre o corpo docente e discente de 
     todos os programas de pós-graduação registrados no país (ver: https://dadosabertos.capes.gov.br/)
+    {% endblocktranslate %}
 </p>
 
 <p>
+    {% blocktranslate trimmed %}
     Para a recuperação dos dados dos programas foram baixados todos os arquivos csv relativos à 
     <a href="https://dadosabertos.capes.gov.br/organization/diretoria-de-avaliacao">avaliação da Pós-Graduação</a> disponibilizados pela CAPES. Posteriormente,
     os registros relativos à UFRJ foram programaticamente extraídos de todos os arquivos através da linguagem Python. Os dados filtrados foram limpos e reestruturados,
     sendo posteriormente utilizados para a população do banco de dados utilizado para os painéis de pessoal e pós-graduação. À medida que a CAPES disponibilizar dados para 
     anos mais recentes, a equipe do GID irá baixá-los, limpá-los e adicioná-los ao banco de dados para que as análises disponibilizadas estejam tão atualizadas quanto possível.
+    {% endblocktranslate %}
 </p>
 
 <p>
+    {% blocktranslate trimmed %}
     O conceito 'A' reflete o status de 'Aprovado' na Plataforma Sucupira. Este status é atribuído a 
     Propostas de Cursos Novos (APCN) recém-autorizadas, que já estão em funcionamento, mas que aguardam sua primeira avaliação.
-    
+    {% endblocktranslate %}
 </p>
 
 <p>
+    {% blocktranslate trimmed %}
     Para este painel, os dados estão apresentados em dois blocos, um com a visão geral do conjunto de programas e outro com informações 
     individualizadas sobre os mesmos, para os quais foram selecionadas variáveis que descrevem aspectos relevantes sobre a Pós-Graduação 
     na UFRJ.
+    {% endblocktranslate %}
 </p>
 
 {% endblock %} 
 
 {% block conteudo_secundario %}
-<h5><a href="{% url 'posgrad:posgrad_ufrj' %}">Programas - Geral</a></h5>
+<h5><a href="{% url 'posgrad:posgrad_ufrj' %}">{% translate "Programas - Geral" %}</a></h5>
 
 <p>
+    {% blocktranslate trimmed %}
     Inclui os totais de Programas de Pós-Graduação da UFRJ segundo o ano, o conceito Capes, a modalidade e a área do Programa.
+    {% endblocktranslate %}
 </p>
 
 
-<h5><a href="{% url 'posgrad:ppgs' %}">Programas - Individual</a></h5>
+<h5><a href="{% url 'posgrad:ppgs' %}">{% translate "Programas - Individual" %}</a></h5>
 
 <p>
+    {% blocktranslate trimmed %}
     Inclui detalhes de cada Programa de Pós-Graduação, incluindo informações 
     gerais do Programa (nome, ano de criação, área de avaliação, etc...), assim 
     como a evolução do conceito Capes, média de meses para a titulação, total 
-    de discentes e de docentes, dentre outros indicadores. 
+    de discentes e de docentes, dentre outros indicadores.
+    {% endblocktranslate %}
 </p>
 
 

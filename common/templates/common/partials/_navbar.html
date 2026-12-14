@@ -1,28 +1,44 @@
-{% load static %}
+{% load static i18n common_tags %}
 
 <nav class="navbar navbar-dark" style="background-color: #003366;">
     <div class="container-fluid">
         <a class="navbar-brand logo-item" href="{% url 'homepage:index' %}">
-            <img src="{% static 'common/images/ufrj_logo.png' %}" alt="Logo" class="logo-image me-4">
+            <img src="{% static 'common/images/ufrj_logo.png' %}" alt="{% translate 'Logo da UFRJ' %}" class="logo-image me-4">
 
-            <span class="navbar-title d-none d-sm-inline">PÓS-GRADUAÇÃO E PESQUISA DA UFRJ EM NÚMEROS</span>
+            <span class="navbar-title d-none d-sm-inline">{% translate "PÓS-GRADUAÇÃO E PESQUISA DA UFRJ EM NÚMEROS" %}</span>
         </a>
         
+        <div class="d-flex align-items-center">
+
+        {# Seletor de idioma: leva para a mesma página no outro idioma #}
+        {% get_current_language as idioma_atual %}
+        <div class="seletor-idioma me-3" role="group" aria-label="{% translate 'Idioma' %}">
+            <a href="{% url_no_idioma 'pt-br' %}" lang="pt-br" hreflang="pt-br"
+               class="{% if idioma_atual == 'pt-br' %}ativo{% endif %}"
+               {% if idioma_atual == 'pt-br' %}aria-current="true"{% endif %}>PT</a>
+            <span aria-hidden="true">|</span>
+            <a href="{% url_no_idioma 'en' %}" lang="en" hreflang="en"
+               class="{% if idioma_atual == 'en' %}ativo{% endif %}"
+               {% if idioma_atual == 'en' %}aria-current="true"{% endif %}>EN</a>
+        </div>
+
         <button class="navbar-toggler d-flex align-items-center" 
                 type="button" 
                 data-bs-toggle="offcanvas" 
                 data-bs-target="#offCanvasMenu" 
                 aria-controls="offCanvasMenu" 
-                aria-label="Abrir Menu Principal"
+                aria-label="{% translate 'Abrir Menu Principal' %}"
                 style="border: none; padding-right: 0;">
             
             <span class="navbar-title d-none d-sm-block me-3" 
                   style="color: #ffffff; font-weight: 500; font-size: 1.1rem; letter-spacing: 1px;">
-                MENU PRINCIPAL
+                {% translate "MENU PRINCIPAL" %}
             </span>
             
             <span class="navbar-toggler-icon"></span>
         </button>
+
+        </div>
 
     </div>
 </nav>
@@ -30,8 +46,8 @@
 <div class="offcanvas offcanvas-end" tabindex="-1" id="offCanvasMenu" aria-labelledby="offCanvasMenuLabel">
     
     <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="offCanvasMenuLabel" style="color: #003366;">MENU PRINCIPAL</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar Menu"></button>
+        <h5 class="offcanvas-title" id="offCanvasMenuLabel" style="color: #003366;">{% translate "MENU PRINCIPAL" %}</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="{% translate 'Fechar Menu' %}"></button>
     </div>
     
     <div class="offcanvas-body p-0 d-flex flex-column">
@@ -39,17 +55,17 @@
         <div class="list-group list-group-flush custom-menu-links flex-grow-1">
             
             <a href="{% url 'homepage:index' %}" class="list-group-item list-group-item-action">
-                Homepage
+                {% translate "Página inicial" %}
             </a>
 
             <a href="{% url 'homepage:indicadores' %}" class="list-group-item list-group-item-action">
-                Indicadores Gerais
+                {% translate "Indicadores Gerais" %}
             </a>
             
             <div class="nav-item-group">
                 <div class="list-group-item custom-menu-links-parent d-flex justify-content-between align-items-center">
                     <a href="{% url 'openalex:index' %}" class="list-group-item-link">
-                        Pesquisa
+                        {% translate "Pesquisa" %}
                     </a>
                     <button class="btn btn-sm p-0 custom-toggle-btn" 
                             type="button" 
@@ -61,16 +77,16 @@
                     </button>
                 </div>
                 <div class="collapse" id="collapsePesquisa">
-                    <a href="{% url 'openalex:producao' %}" class="list-group-item list-group-item-action sub-item">Produção</a>
-                    <a href="{% url 'openalex:impacto' %}" class="list-group-item list-group-item-action sub-item">Impacto</a>
-                    <a href="{% url 'openalex:colaboracao' %}" class="list-group-item list-group-item-action sub-item">Colaboração</a>
+                    <a href="{% url 'openalex:producao' %}" class="list-group-item list-group-item-action sub-item">{% translate "Produção" %}</a>
+                    <a href="{% url 'openalex:impacto' %}" class="list-group-item list-group-item-action sub-item">{% translate "Impacto" %}</a>
+                    <a href="{% url 'openalex:colaboracao' %}" class="list-group-item list-group-item-action sub-item">{% translate "Colaboração" %}</a>
                 </div>
             </div>
             
             <div class="nav-item-group">
                 <div class="list-group-item custom-menu-links-parent d-flex justify-content-between align-items-center">
                     <a href="{% url 'pessoal:index' %}" class="list-group-item-link">
-                        Pós-Graduação: Pessoal
+                        {% translate "Pós-Graduação: Pessoal" %}
                     </a>
                     <button class="btn btn-sm p-0 custom-toggle-btn" 
                             type="button" 
@@ -82,15 +98,15 @@
                     </button>
                 </div>
                 <div class="collapse" id="collapsePessoal">
-                    <a href="{% url 'pessoal:pessoal_discentes' %}" class="list-group-item list-group-item-action sub-item">Discentes</a>
-                    <a href="{% url 'pessoal:pessoal_docentes' %}" class="list-group-item list-group-item-action sub-item">Docentes</a>
+                    <a href="{% url 'pessoal:pessoal_discentes' %}" class="list-group-item list-group-item-action sub-item">{% translate "Discentes" %}</a>
+                    <a href="{% url 'pessoal:pessoal_docentes' %}" class="list-group-item list-group-item-action sub-item">{% translate "Docentes" %}</a>
                 </div>
             </div>
 
             <div class="nav-item-group">
                 <div class="list-group-item custom-menu-links-parent d-flex justify-content-between align-items-center">
                     <a href="{% url 'posgrad:index' %}" class="list-group-item-link">
-                        Pós-Graduação: Programas
+                        {% translate "Pós-Graduação: Programas" %}
                     </a>
                     <button class="btn btn-sm p-0 custom-toggle-btn" 
                             type="button" 
@@ -102,15 +118,15 @@
                     </button>
                 </div>
                 <div class="collapse" id="collapsePosgrad">
-                     <a href="{% url 'posgrad:posgrad_ufrj' %}" class="list-group-item list-group-item-action sub-item">Geral</a>
-                     <a href="{% url 'posgrad:ppgs' %}" class="list-group-item list-group-item-action sub-item">Individual</a>
+                     <a href="{% url 'posgrad:posgrad_ufrj' %}" class="list-group-item list-group-item-action sub-item">{% translate "Geral" %}</a>
+                     <a href="{% url 'posgrad:ppgs' %}" class="list-group-item list-group-item-action sub-item">{% translate "Individual" %}</a>
                 </div>
             </div>
 
             <div class="nav-item-group">
                 <div class="list-group-item custom-menu-links-parent d-flex justify-content-between align-items-center">
                     <a href="{% url 'rankings:index' %}" class="list-group-item-link">
-                        Rankings
+                        {% translate "Rankings" %}
                     </a>
                     <button class="btn btn-sm p-0 custom-toggle-btn" 
                             type="button" 
@@ -122,13 +138,13 @@
                     </button>
                 </div>
                 <div class="collapse" id="collapseRankings">
-                    <a href="{% url 'rankings:academicos' %}" class="list-group-item list-group-item-action sub-item">Acadêmicos</a>
-                    <a href="{% url 'rankings:sustentabilidade' %}" class="list-group-item list-group-item-action sub-item">Sustentabilidade</a>
+                    <a href="{% url 'rankings:academicos' %}" class="list-group-item list-group-item-action sub-item">{% translate "Acadêmicos" %}</a>
+                    <a href="{% url 'rankings:sustentabilidade' %}" class="list-group-item list-group-item-action sub-item">{% translate "Sustentabilidade" %}</a>
                 </div>
             </div>
 
             <a href="{% url 'homepage:cartilhas' %}" class="list-group-item list-group-item-action">
-                Cartilhas do GID
+                {% translate "Cartilhas do GID" %}
             </a>
 
             <!-- Paineis criados pelo framework 'baseGraficos' do Leo são adicionados aqui... -->
@@ -137,7 +153,7 @@
                     <div class="list-group-item custom-menu-links-parent d-flex justify-content-between align-items-center">
                         <!-- Substitua o "#" caso exista uma página índice (index) geral para esses itens -->
                         <a href="#" class="list-group-item-link">
-                            Painéis Dinâmicos <!-- Coloque o título do grupo aqui -->
+                            {% translate "Painéis Dinâmicos" %} <!-- Coloque o título do grupo aqui -->
                         </a>
                         <button class="btn btn-sm p-0 custom-toggle-btn" 
                                 type="button" 
@@ -164,7 +180,7 @@
 
         <div class="list-group list-group-flush" style="border-top: 1px solid #ddd;">
                 <a href="{% url 'admin:index' %}" class="list-group-item list-group-item-action text-center" style="color: #003366; font-weight: 500;">
-                    <i class="fas fa-lock me-2"></i>Painel de Administração
+                    <i class="fas fa-lock me-2"></i>{% translate "Painel de Administração" %}
                 </a>
         </div>
         

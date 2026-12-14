@@ -1,4 +1,4 @@
-{% load static %}
+{% load static i18n %}
 
 <footer id="custom-site-footer" class="footer-dark">
     <div class="container-fluid py-4">
@@ -9,14 +9,14 @@
                 
                 <div class="footer-logo-wrapper me-4"> {# me-4 adiciona margem à direita para separar do endereço #}
                     <a href="https://ufrj.br">
-                        <img src="{% static 'common/images/ufrj_logo_footer.png' %}" alt="Logo UFRJ" class="footer-ufrj-logo">
+                        <img src="{% static 'common/images/ufrj_logo_footer.png' %}" alt="{% translate 'Logo UFRJ' %}" class="footer-ufrj-logo">
                     </a>
                 </div>
                 
                 <p class="footer-address">
-                    Av. Pedro Calmon. nº 550 – Prédio da Reitoria, 2º andar<br>
+                    Av. Pedro Calmon. nº 550 – {% translate "Prédio da Reitoria, 2º andar" %}<br>
                     Cidade Universitária – Rio de Janeiro, RJ – CEP 21941-901<br>
-                    Telefone: +55 (21) 3938-9600
+                    {% translate "Telefone" %}: +55 (21) 3938-9600
                 </p>
             </div>
             
@@ -24,15 +24,15 @@
                 
                 <div class="footer-institutionals-logos d-flex justify-content-start align-items-center me-5"> {# me-5 separa do texto "Desenvolvido por" #}
                     <a href="http://www.ouvidoria.ufrj.br">
-                        <img src="{% static 'common/images/logo_ouvidoria_ufrj.png' %}" alt="Ouvidoria UFRJ" class="footer-ouvidoria-logo mx-4">
+                        <img src="{% static 'common/images/logo_ouvidoria_ufrj.png' %}" alt="{% translate 'Ouvidoria UFRJ' %}" class="footer-ouvidoria-logo mx-4">
                     </a>
                     <a href="https://www.gov.br/acessoainformacao/pt-br">
-                        <img src="{% static 'common/images/logo_acesso_info_ufrj.png' %}" alt="Acesso à Informação" class="footer-acesso-info-logo mx-4">
+                        <img src="{% static 'common/images/logo_acesso_info_ufrj.png' %}" alt="{% translate 'Acesso à Informação' %}" class="footer-acesso-info-logo mx-4">
                     </a>
                 </div>
             
                 <div class="developed-by-wrapper text-center">
-                    <p class="developed-by-text mb-0"><a href="{% url 'homepage:creditos' %}">Desenvolvimento e  créditos</a></p>
+                    <p class="developed-by-text mb-0"><a href="{% url 'homepage:creditos' %}">{% translate "Desenvolvimento e créditos" %}</a></p>
                 <!--
                 <div class="developed-by-wrapper text-center">
                     <p class="developed-by-text mb-0">Desenvolvido por</p>
@@ -49,9 +49,9 @@
 
         <div class="footer-credits d-flex justify-content-between align-items-center flex-wrap pt-3">
             <p class="footer-copyright mb-0">
-                &copy; {% now "Y" %} <a href="https://pr2.ufrj.br">PR2 – Pró-Reitoria de Pós-Graduação e Pesquisa</a>
+                &copy; {% now "Y" %} <a href="https://pr2.ufrj.br">PR2 – {% translate "Pró-Reitoria de Pós-Graduação e Pesquisa" %}</a>
             </p>
-            <a href="#top" class="to-the-top text-white">Voltar ao topo ↑</a>
+            <a href="#top" class="to-the-top text-white">{% translate "Voltar ao topo" %} ↑</a>
         </div>
     </div>
 </footer>

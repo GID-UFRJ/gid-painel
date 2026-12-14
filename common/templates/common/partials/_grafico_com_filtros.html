@@ -1,4 +1,5 @@
 {# em common/partials/_grafico_com_filtros.html (VERSÃO REFORÇADA) #}
+{% load i18n %}
 
 
 <div class="container mt-4">
@@ -46,7 +47,7 @@
                     d-flex justify-content-center align-items-center"
              style="z-index: 10; background: rgba(255,255,255,0.7); pointer-events: none;">
             <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
-                <span class="visually-hidden">Carregando...</span>
+                <span class="visually-hidden">{% translate "Carregando..." %}</span>
             </div>
         </div>
 

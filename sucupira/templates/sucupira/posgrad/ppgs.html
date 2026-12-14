@@ -1,4 +1,5 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 
 {% block conteudo %}
 
@@ -6,13 +7,13 @@
 
 
     <div class="mb-4">
-        <h1>PPG's da UFRJ: Individual</h1>
-        <p class="lead">Dados sobre cada um dos Programas de Pós-Graduação da UFRJ.</p>
+        <h1>{% translate "PPG's da UFRJ: Individual" %}</h1>
+        <p class="lead">{% translate "Dados sobre cada um dos Programas de Pós-Graduação da UFRJ." %}</p>
     </div>
 
     <hr class="my-2">
 
-    <h3 class="text-center mb-2">Programas de Pós-Graduação disponíveis:</h1>
+    <h3 class="text-center mb-2">{% translate "Programas de Pós-Graduação disponíveis:" %}</h3>
 
     {% if programas_agrupados %}
     <div class="container-fluid mt-3" style="padding: 15px;">
@@ -50,6 +51,6 @@
         </div>
     </div>
     {% else %}
-    <p>Nenhum programa de pós-graduação encontrado.</p>
+    <p>{% translate "Nenhum programa de pós-graduação encontrado." %}</p>
     {% endif %}
 {% endblock %}

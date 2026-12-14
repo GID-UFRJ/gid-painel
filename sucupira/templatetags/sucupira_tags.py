@@ -1,6 +1,7 @@
 # sucupira/templatetags/sucupira_tags.py
 
 from django import template
+from django.utils.translation import gettext as _
 from sucupira.models import (
     ProgramaGrandeArea, GrauCurso, DiscenteSituacao,
     ProgramaModalidade, DocenteCategoria, DocenteBolsaProdutividade, Ano,
@@ -12,11 +13,13 @@ register = template.Library()
 # Caminho base para os filtros atômicos para evitar repetição
 PATH_FILTROS_ATOMicos = "common/partials/filtros/"
 
-agrupamentos_disponiveis_individuos = {
-            'Sexo': 'sexo',
-            'Nacionalidade': 'nacionalidade',
-            'Faixa Etária': 'faixa_etaria',
-        }
+def agrupamentos_disponiveis_individuos():
+    # Função (e não constante) para que os rótulos sejam traduzidos no idioma da requisição
+    return {
+        _('Sexo'): 'sexo',
+        _('Nacionalidade'): 'nacionalidade',
+        _('Faixa Etária'): 'faixa_etaria',
+    }
 
 
 # =============================================================================
@@ -55,7 +58,7 @@ def render_filtros_pessoal(context, tipo, url_grafico, grafico_id, spinner_id, g
             "graus_curso": GrauCurso.objects.all(),
             "situacoes": DiscenteSituacao.objects.all(),
         })
-        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos
+        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos()
 
     elif tipo == "docentes":
         lista_de_filtros = [
@@ -72,7 +75,7 @@ def render_filtros_pessoal(context, tipo, url_grafico, grafico_id, spinner_id, g
             "grandes_areas": ProgramaGrandeArea.objects.all(), "modalidades": ProgramaModalidade.objects.all(),
             "categorias": DocenteCategoria.objects.all(), "bolsas": DocenteBolsaProdutividade.objects.all(),
         })
-        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos
+        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos()
 
     elif tipo == 'sunburst':
         lista_de_filtros = [ f"{PATH_FILTROS_ATOMicos}_filtro_ano_unico.html" ]
@@ -128,8 +131,8 @@ def render_filtros_posgrad_ufrj(context, tipo, url_grafico, grafico_id, spinner_
             "modalidades": ProgramaModalidade.objects.all()
         })
         agrupamentos_disponiveis = {
-            'Conceito CAPES': 'conceito',
-            'PPG em Rede': 'in_rede',
+            _('Conceito CAPES'): 'conceito',
+            _('PPG em Rede'): 'in_rede',
             # Adicione aqui se tiver mais agrupamentos para este tipo
         }
 
@@ -171,7 +174,7 @@ def render_filtros_ppg_detalhe(context, tipo, url_grafico, grafico_id, spinner_i
         ]
         ctx.update({"graus_curso": GrauCurso.objects.all(), 
                     "situacoes": DiscenteSituacao.objects.all()})
-        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos
+        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos()
 
     elif tipo == "docentes":
         lista_de_filtros = [
@@ -183,7 +186,7 @@ def render_filtros_ppg_detalhe(context, tipo, url_grafico, grafico_id, spinner_i
             f"{PATH_FILTROS_ATOMicos}_filtro_bolsa_produtividade.html",
         ]
         ctx.update({"categorias": DocenteCategoria.objects.all(), "bolsas": DocenteBolsaProdutividade.objects.all()})
-        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos
+        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos()
 
     elif tipo == "media_titulacao":
         lista_de_filtros = [
@@ -192,7 +195,7 @@ def render_filtros_ppg_detalhe(context, tipo, url_grafico, grafico_id, spinner_i
             f"{PATH_FILTROS_ATOMicos}_filtro_agrupamento.html", f"{PATH_FILTROS_ATOMicos}_filtro_grau_curso.html",
         ]
         ctx.update({"graus_curso": GrauCurso.objects.all()})
-        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos
+        agrupamentos_disponiveis = agrupamentos_disponiveis_individuos()
 
     
     elif tipo == "conceito_programa":

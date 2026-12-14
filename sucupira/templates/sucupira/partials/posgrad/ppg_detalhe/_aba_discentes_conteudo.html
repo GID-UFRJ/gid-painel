@@ -1,19 +1,19 @@
 {# sucupira/templates/sucupira/partials/posgrad/_aba_discentes_conteudo.html #}
 
-{% load sucupira_tags %}
+{% load sucupira_tags i18n %}
 
 
 
 {% include "common/partials/_indice_graficos.html" with lista_sumario=plotter.sumario_agrupado.discentes %}
 
-<h3 style="text-align: center;">Contagem de discentes</h3>
+<h3 style="text-align: center;">{% translate "Contagem de discentes" %}</h3>
 
 {# UPDATED URL TAG #}
 {% url 'sucupira:htmx_grafico_ppg_detalhe' programa_id=programa.id nome_plot='discentes_por_ano_ppg' as url_discentes_ano %}
 {% render_filtros_ppg_detalhe "discentes" url_grafico=url_discentes_ano grafico_id="discentes-ano" spinner_id="spinner-discentes-ano" grafico_html=discentes_ano_plot plotter_name="ppg_detalhe" nome_plot="discentes_por_ano_ppg" programa_id=programa.id %}
 
 <br>
-<h3 style="text-align: center;">Média de meses para titulação</h3>
+<h3 style="text-align: center;">{% translate "Média de meses para titulação" %}</h3>
 
 {# UPDATED URL TAG #}
 {% url 'sucupira:htmx_grafico_ppg_detalhe' programa_id=programa.id nome_plot='media_titulacao_por_ano' as url_media_titulacao_ano %}

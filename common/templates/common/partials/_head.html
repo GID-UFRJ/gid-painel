@@ -1,4 +1,4 @@
-{% load static %}
+{% load static i18n %}
 
 <!-- _head.html -->
 <meta charset="UTF-8">
@@ -30,4 +30,4 @@
 <script defer src="{% static 'common/js/plot_resizer.js' %}"></script> 
 
 <!-- Título da página (pode ser sobrescrito com o block title) -->
-<title>{% block title %}Painel - PG e Pesquisa da UFRJ em Números{% endblock %}</title>
+<title>{% block title %}{% translate "Painel - PG e Pesquisa da UFRJ em Números" %}{% endblock %}</title>

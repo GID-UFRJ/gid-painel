@@ -1,5 +1,6 @@
+{% load i18n %}
 {# common/templates/common/partials/filtros/_filtro_ano_inicial.html #}
 <div class="col-md-2">
-    <label for="{{ grafico_id }}-ano_inicial" class="form-label">Ano Inicial</label>
+    <label for="{{ grafico_id }}-ano_inicial" class="form-label">{% translate "Ano Inicial" %}</label>
     <input type="number" id="{{ grafico_id }}-ano_inicial" name="ano_inicial" class="form-control" value="2013">
 </div>

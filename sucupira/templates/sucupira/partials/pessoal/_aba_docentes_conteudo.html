@@ -2,7 +2,7 @@
 
 {% load static %}
 
-{% load sucupira_tags %}
+{% load sucupira_tags i18n %}
 
 {# Gráfico 1: Docentes por Ano #}
 {% url 'sucupira:htmx_grafico_sucupira' nome_plot='docentes_por_ano' as url_docentes_ano %}
@@ -17,7 +17,7 @@
 {# NOVO: Nota explicativa do Sunburst #}
 <div class="text-center mt-2">
     <small class="text-muted text-gray-500">
-        <b>Nota:</b> Docentes são contabilizados uma única vez por área. Caso atuem em áreas distintas, serão contados em cada uma delas.
+        <b>{% translate "Nota:" %}</b> {% translate "Docentes são contabilizados uma única vez por área. Caso atuem em áreas distintas, serão contados em cada uma delas." %}
     </small>
 </div>
 

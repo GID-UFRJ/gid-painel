@@ -1,12 +1,12 @@
 {# sucupira/templates/sucupira/partials/posgrad/_aba_programa_conteudo.html #}
 
-{% load sucupira_tags %}
+{% load sucupira_tags i18n %}
 
 {% include "common/partials/_indice_graficos.html" with lista_sumario=plotter.sumario_agrupado.programa %}
 
 
 <div class="d-flex align-items-center mb-3 justify-content-center">
-    <h3 class="mb-0 me-2">Evolução do Conceito CAPES</h3>
+    <h3 class="mb-0 me-2">{% translate "Evolução do Conceito CAPES" %}</h3>
     <a data-bs-toggle="collapse" href="#collapseConceitosCapes" role="button" aria-expanded="false" aria-controls="collapseConceitosCapes" style="color: #003366; text-decoration: none; margin-left: 10px; font-weight: 500;">
         <i class="fas fa-info-circle"></i> 
     </a>
@@ -15,14 +15,14 @@
 <!-- O conteúdo do Collapse (escondido por padrão) -->
 <div class="collapse mt-2" id="collapseConceitosCapes">
     <div class="card card-body" style="font-size: 0.85em; color: #555; background-color: #f8f9fa; border-left: 3px solid #003366;">
-        Os conceitos variam de 1 a 7, conforme a escala oficial da 
+        {% translate "Os conceitos variam de 1 a 7, conforme a escala oficial da" %}
         <a href="https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao" target="_blank" rel="noopener noreferrer" style="color: #003366; text-decoration: underline;">
-            Avaliação da CAPES
+            {% translate "Avaliação da CAPES" %}
         </a>:
         <ul style="margin-top: 5px; margin-bottom: 0; padding-left: 20px;">
-            <li><b>1 e 2:</b> Desempenho insuficiente (implica descredenciamento).</li>
-            <li><b>3 a 5:</b> Desempenho de Regular a Muito Bom.</li>
-            <li><b>6 e 7:</b> Excelência e inserção internacional (exige nível de Doutorado).</li>
+            <li><b>{% translate "1 e 2:" %}</b> {% translate "Desempenho insuficiente (implica descredenciamento)." %}</li>
+            <li><b>{% translate "3 a 5:" %}</b> {% translate "Desempenho de Regular a Muito Bom." %}</li>
+            <li><b>{% translate "6 e 7:" %}</b> {% translate "Excelência e inserção internacional (exige nível de Doutorado)." %}</li>
         </ul>
     </div>
 </div>
@@ -30,20 +30,22 @@
 <div class="collapse mb-4" id="explicacaoConceito">
     <div class="card card-body bg-light border-0">
         <div class="texto-explicativo-grafico" style="font-size: 0.9em; color: #555; margin-top: 15px;">
+            {% blocktranslate trimmed %}
             Este gráfico mostra a evolução do conceito atribuído pela CAPES a este programa ao longo das avaliações. 
-            Eventuais gaps (espaços vazios) na linha indicam anos em que não houve avaliação ou dados disponíveis.<br><br>
+            Eventuais gaps (espaços vazios) na linha indicam anos em que não houve avaliação ou dados disponíveis.
+            {% endblocktranslate %}<br><br>
                 
-            Os conceitos variam de 1 a 7, conforme a escala oficial da 
+            {% translate "Os conceitos variam de 1 a 7, conforme a escala oficial da" %}
             <a href="https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao" target="_blank" rel="noopener noreferrer" style="color: #003366; text-decoration: underline;">
-                Avaliação da CAPES
+                {% translate "Avaliação da CAPES" %}
             </a>:
             <ul style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
-                <li><b>1 e 2:</b> Desempenho insuficiente (implica descredenciamento).</li>
-                <li><b>3 a 5:</b> Desempenho de Regular a Muito Bom.</li>
-                <li><b>6 e 7:</b> Excelência e inserção internacional (exige nível de Doutorado).</li>
+                <li><b>{% translate "1 e 2:" %}</b> {% translate "Desempenho insuficiente (implica descredenciamento)." %}</li>
+                <li><b>{% translate "3 a 5:" %}</b> {% translate "Desempenho de Regular a Muito Bom." %}</li>
+                <li><b>{% translate "6 e 7:" %}</b> {% translate "Excelência e inserção internacional (exige nível de Doutorado)." %}</li>
             </ul>
             
-            O conceito <b>A</b> significa ausência de conceito consolidado, comum em programas recém-criados.
+            {% blocktranslate trimmed %}O conceito <b>A</b> significa ausência de conceito consolidado, comum em programas recém-criados.{% endblocktranslate %}
         </div>
     </div>
 </div>
@@ -53,5 +55,5 @@
 {% render_filtros_ppg_detalhe "conceito_programa" url_grafico=url_conceito_programa_ano grafico_id="programa-ano" spinner_id="spinner-programa-ano" grafico_html=conceito_programa_ano_plot plotter_name="ppg_detalhe" nome_plot="conceito_programa_por_ano" programa_id=programa.id %}
 
 <div class="texto-explicativo-grafico text-center" style="font-size: 0.85em; color: #6c757d; margin-top: 10px; margin-bottom: 1px;">
-    <b>NOTA:</b> O conceito A indica ausência de nota consolidada pela CAPES no momento da coleta dos dados.
+    <b>{% translate "NOTA:" %}</b> {% translate "O conceito A indica ausência de nota consolidada pela CAPES no momento da coleta dos dados." %}
 </div>

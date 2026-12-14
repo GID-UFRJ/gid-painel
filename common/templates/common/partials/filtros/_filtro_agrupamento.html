@@ -1,10 +1,11 @@
+{% load i18n %}
 {# common/templates/common/partials/filtros/_filtro_agrupamento.html #}
 
 <div class="col-md-2">
-    <label for="{{ grafico_id }}-agrupamento" class="form-label">Agrupar por</label>
+    <label for="{{ grafico_id }}-agrupamento" class="form-label">{% translate "Agrupar por" %}</label>
     <select id="{{ grafico_id }}-agrupamento" name="agrupamento" class="form-select">
         
-        <option value="" selected>Total</option> 
+        <option value="" selected>{% translate "Total" %}</option> 
         
         {# Agora iteramos sobre os itens (chave, valor) do dicionário agrupamentos_disponiveis. #}
         {% for titulo_visivel, valor_interno in agrupamentos_disponiveis.items %}

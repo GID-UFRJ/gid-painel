@@ -13,12 +13,14 @@
 
 <!-- Colaborações por ano -->
 <div id="container-colab-ano">
-    {% render_filtros_producao tipo="evolucao_colaboracao" url_grafico="/pesquisa/graficos/evolucao_colaboracao/" grafico_id="colab-ano" spinner_id="spinner-colab-ano" grafico_html=graf_01 plotter_name="openalex" nome_plot="evolucao_colaboracao" %}
+    {% url 'openalex:grafico_generico_openalex' nome_plot='evolucao_colaboracao' as url_evolucao_colaboracao %}
+    {% render_filtros_producao tipo="evolucao_colaboracao" url_grafico=url_evolucao_colaboracao grafico_id="colab-ano" spinner_id="spinner-colab-ano" grafico_html=graf_01 plotter_name="openalex" nome_plot="evolucao_colaboracao" %}
 </div>
 
 <!-- Top instituições colaboradoras -->
 <div id="container-top-colab" class="mt-5">
-    {% render_filtros_producao tipo="top_instituicoes" url_grafico="/pesquisa/graficos/top_instituicoes/" grafico_id="top-colab" spinner_id="spinner-top-colab" grafico_html=graf_02 plotter_name="openalex" nome_plot="top_instituicoes" %}
+    {% url 'openalex:grafico_generico_openalex' nome_plot='top_instituicoes' as url_top_instituicoes %}
+    {% render_filtros_producao tipo="top_instituicoes" url_grafico=url_top_instituicoes grafico_id="top-colab" spinner_id="spinner-top-colab" grafico_html=graf_02 plotter_name="openalex" nome_plot="top_instituicoes" %}
 </div>
 
 

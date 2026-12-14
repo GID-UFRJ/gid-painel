@@ -1,6 +1,7 @@
 {# sucupira/partials/pessoal_ppg.html #}
 
 {% extends 'common/base.html' %} 
+{% load i18n %}
 
 {% load sucupira_tags %}
 
@@ -12,8 +13,8 @@
 <div class="container mt-4">
 
     <div class="mb-4">
-        <h1>PPG's da UFRJ: Geral</h1>
-        <p class="lead">Dados sobre os Programas de Pós-Graduação da UFRJ considerados em conjunto.</p>
+        <h1>{% translate "PPG's da UFRJ: Geral" %}</h1>
+        <p class="lead">{% translate "Dados sobre os Programas de Pós-Graduação da UFRJ considerados em conjunto." %}</p>
     </div>
 
     <hr class="my-2">
@@ -26,7 +27,7 @@
 
 
     <div id="nota-conceito-a" class="texto-explicativo-grafico text-center" style="display: none; font-size: 0.85em; color: #6c757d; margin-top: 10px; margin-bottom: 0px;">
-        <b>NOTA:</b> O conceito A indica ausência de nota consolidada pela CAPES no momento da coleta dos dados.
+        <b>{% translate "NOTA:" %}</b> {% translate "O conceito A indica ausência de nota consolidada pela CAPES no momento da coleta dos dados." %}
     </div>
 
     {#Importacao do script para exibir a nota apenas quando o agrupamento adequado estiver selecionado #}

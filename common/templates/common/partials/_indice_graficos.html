@@ -1,6 +1,6 @@
 {# common/partials/_indice_graficos.html #}
 
-{% load static %}
+{% load static i18n %}
 
 {# PROTEÇÃO: Só executa se houver gráficos para mostrar #}
 {% if lista_sumario or plotter %}
@@ -18,7 +18,7 @@
                 <div class="d-flex align-items-center flex-wrap gap-2 w-100">
                     
                     <span class="fw-bold text-muted me-2">
-                        <i class="fas fa-list-ul me-1"></i> Ir para:
+                        <i class="fas fa-list-ul me-1"></i> {% translate "Ir para:" %}
                     </span>
                     
                     {% for grafico in target_list %}
@@ -30,8 +30,8 @@
                     <div class="ms-auto">
                         <a href="#" id="btn-voltar-topo" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" 
                            class="btn btn-sm btn-outline-secondary rounded-pill px-3" 
-                           title="Voltar ao início">
-                            <i class="fas fa-arrow-up me-1"></i> Topo
+                           title="{% translate 'Voltar ao início' %}">
+                            <i class="fas fa-arrow-up me-1"></i> {% translate "Topo" %}
                         </a>
                     </div>
 

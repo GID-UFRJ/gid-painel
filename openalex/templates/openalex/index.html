@@ -1,30 +1,36 @@
 {% extends "common/base_index.html" %}
 
-{% load i18n %} {# Carregado para podermos utilizar o bloco 'blocktrans'  #}
+{% load i18n %}
 
 {% block conteudo_principal %}
 
-<h4>PESQUISA da UFRJ</h4>
+<h4>{% translate "PESQUISA da UFRJ" %}</h4>
 
 <p>
+    {% blocktranslate trimmed %}
     Os dados disponíveis neste painel foram coletados do <a href='https://openalex.org/'>OpenAlex</a>, 
     uma base de dados de produção científica que organiza e disponibiliza 
     centenas de milhões de  documentos científicos em diferentes formatos.
+    {% endblocktranslate %}
 </p>
 
 <p>
+    {% blocktranslate trimmed %}
     Para recuperar os dados da UFRJ, foi utilizado o critério endereço 
     de filiação dos autores. Assim, os dados desta seção incluem documentos 
     com pelo menos uma autoria filiada à UFRJ. Os dados foram obtidos programaticamente
     a partir da <a href="https://docs.openalex.org/how-to-use-the-api/api-overview">API da OpenAlex</a>
     e foram modelados para amarzenamento em um banco de dados relacional. A equipe do 
     <a href="https://pr2.ufrj.br/gid/">GID</a> atualiza esses dados a cada seis meses.
+    {% endblocktranslate %}
 </p>
 
 <p>
+    {% blocktranslate trimmed %}
     Para este painel, os dados estão apresentados em três blocos, Produção, Impacto e Colaboração. 
     Para cada um deles selecionamos algumas variáveis que descrevem aspectos relevantes da pesquisa 
     realizada na e pela UFRJ.
+    {% endblocktranslate %}
 </p>
 
 <!--
@@ -40,9 +46,9 @@
 
 
     <h5>
-        <a href="{% url 'openalex:producao' %}">Produção</a>
+        <a href="{% url 'openalex:producao' %}">{% translate "Produção" %}</a>
 
-            {% blocktrans asvar producao_nota %}
+            {% blocktranslate trimmed asvar producao_nota %}
                 <p>
                     As áreas de conhecimento apresentadas nesta seção foram atribuídas pela OpenAlex, 
                     não sendo possível a comparação entre as áreas, pois os totais são impactados pelo número 
@@ -55,19 +61,21 @@
                     de acesso aberto. A autoria correspondente foi incluída nesta seção, pois ela 
                     revela a real liderança da UFRJ na pesquisa publicada.
                 </p>
-            {% endblocktrans %}    
+            {% endblocktranslate %}    
 
             {% include "common/partials/_info_adicional.html" with texto=producao_nota %}
     </h5>
 
     <p>
-        Inclui os totais da produção científica da UFRJ segundo ano de publicação, tipo de documento, área, tipo de acesso e autoria correspondente. 
+        {% blocktranslate trimmed %}
+        Inclui os totais da produção científica da UFRJ segundo ano de publicação, tipo de documento, área, tipo de acesso e autoria correspondente.
+        {% endblocktranslate %}
     </p>    
 
     <h5 class="mt-4">
-        <a href="{% url 'openalex:impacto' %}">Impacto</a>
+        <a href="{% url 'openalex:impacto' %}">{% translate "Impacto" %}</a>
 
-        {% blocktrans asvar impacto_nota %}
+        {% blocktranslate trimmed asvar impacto_nota %}
             <p>
                 Importante destacar que a citação não é sinônimo de qualidade da pesquisa publicada, mas do impacto ou da visibilidade dela. 
                 Há inúmeros fatores que contribuem para o aumento de citação de uma pesquisa publicada (<a href='https://pubmed.ncbi.nlm.nih.gov/25272615/'>Erikson & Erlandson, 2014</a>). 
@@ -86,37 +94,41 @@
                 tipo de documento e área de conhecimento. Um valor superior a 1,0 indica que o artigo ou conjunto analisado 
                 possui um impacto acima da média global. <a href='https://docs.openalex.org/api-entities/works/work-object#fwci' target='_blank'>Saiba mais sobre a metodologia da métrica</a>.
             </p>
-        {% endblocktrans %}    
+        {% endblocktranslate %}    
 
         {% include "common/partials/_info_adicional.html" with texto=impacto_nota %}
     
     </h5>
 
     <p>
+        {% blocktranslate trimmed %}
         Inclui os diversas métricas de citação recebidos pela produção científica da UFRJ segundo o ano, 
         a área do periódico e o tipo de acesso. Inclui também o Índice H da UFRJ segundo estas mesmas variáveis.
+        {% endblocktranslate %}
     </p>
 
 
     <h5 class="mt-4">
-        <a href="{% url 'openalex:colaboracao' %}">Colaboração</a>
+        <a href="{% url 'openalex:colaboracao' %}">{% translate "Colaboração" %}</a>
     
-        {% blocktrans asvar colaboracao_nota %}
+        {% blocktranslate trimmed asvar colaboracao_nota %}
 
             <p>
                 As análises permitem visualizar não apenas as parcerias da UFRJ, mas também eventual dependência seja de colaboradores estrangeiros seja de colaboradores brasileiros.
             </p>
 
-        {% endblocktrans %}    
+        {% endblocktranslate %}    
 
         {% include "common/partials/_info_adicional.html" with texto=colaboracao_nota %}
 
     </h5>
 
     <p>
+        {% blocktranslate trimmed %}
         Inclui os totais por ano da produção com pelo menos uma autoria filiada a uma instituição estrangeira e com pelo 
         menos uma autoria filiada a uma instituição brasileira; além das instituições estrangeiras 
-        e brasileiras</b> que mais assinaram em conjunto com a UFRJ. 
+        e brasileiras</b> que mais assinaram em conjunto com a UFRJ.
+        {% endblocktranslate %}
     </p>
 
 <!--

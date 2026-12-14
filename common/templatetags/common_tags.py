@@ -1,9 +1,45 @@
 # common/templatetags/common_tags.py
 
 from django import template
+from django.conf import settings
+from django.urls import translate_url
+from django.utils.translation import gettext_lazy as _
 from urllib.parse import unquote
 
 register = template.Library()
+
+# Nomes exibidos nas breadcrumbs para cada trecho de URL conhecido.
+# Trechos ausentes daqui caem na regra antiga (capitalização do próprio trecho).
+NOMES_BREADCRUMBS = {
+    "indicadores": _("Indicadores Gerais"),
+    "cartilhas": _("Cartilhas do GID"),
+    "creditos": _("Créditos"),
+    "pesquisa": _("Pesquisa"),
+    "producao": _("Produção"),
+    "impacto": _("Impacto"),
+    "colaboracao": _("Colaboração"),
+    "pessoal": _("Pessoal"),
+    "pessoal_discentes": _("Discentes"),
+    "pessoal_docentes": _("Docentes"),
+    "posgrad": _("Programas"),
+    "posgrad_ufrj": _("Geral"),
+    "ppgs": _("Individual"),
+    "rankings": _("Rankings"),
+    "academicos": _("Acadêmicos"),
+    "sustentabilidade": _("Sustentabilidade"),
+}
+
+# Prefixos de idioma usados nas URLs (o idioma padrão não tem prefixo)
+PREFIXOS_IDIOMA = {codigo for codigo, _nome in settings.LANGUAGES if codigo != settings.LANGUAGE_CODE}
+
+
+@register.simple_tag(takes_context=True)
+def url_no_idioma(context, codigo_idioma):
+    """
+    Retorna a URL da página atual no idioma informado.
+    Uso: <a href="{% url_no_idioma 'en' %}">EN</a>
+    """
+    return translate_url(context['request'].get_full_path(), codigo_idioma)
 
 @register.simple_tag(takes_context=True)
 def breadcrumbs(context):
@@ -17,14 +53,17 @@ def breadcrumbs(context):
 
     breadcrumbs = []
 
-    # Adiciona "Início" sempre como primeiro item
-    breadcrumbs.append(("Início", "/"))
-
+    # O prefixo de idioma (ex: /en/) entra nas URLs, mas não vira um item da breadcrumb
     url = '/'
+    if parts and parts[0] in PREFIXOS_IDIOMA:
+        url += parts.pop(0) + '/'
+
+    # Adiciona "Início" sempre como primeiro item
+    breadcrumbs.append((_("Início"), url))
 
     for part in parts:
         url += part + '/'
-        name = part.replace('-', ' ').replace('_', ' ').capitalize()
+        name = NOMES_BREADCRUMBS.get(part) or part.replace('-', ' ').replace('_', ' ').capitalize()
         breadcrumbs.append((name, url))
 
     return breadcrumbs
